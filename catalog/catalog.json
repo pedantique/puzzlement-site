@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-25T21:30:22Z",
+  "updated": "2026-11-30T20:43:02Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -4210,6 +4210,1130 @@
           "number": 1
         },
         "scoreJS": "function(t){ var m=t.match(/Dialect #\\d+ \\/ (\\d+:\\d{2})/); if(!m) return null; var l=t.split(/\\r?\\n/).map(function(x){return x.trim();}).filter(function(x){return /^(?:\\uD83D[\\uDFE9\\uDFE5])+$/.test(x);})[0]; if(!l) return m[1]; var q=l.match(/\\uD83D[\\uDFE9\\uDFE5]/g), g=(l.match(/\\uD83D\\uDFE9/g)||[]).length; return m[1]+' \\u00B7 '+g+'/'+q.length; }"
+      }
+    },
+    {
+      "id": "greatest-shrooms",
+      "name": "Shrooms",
+      "emoji": "🍄",
+      "url": "https://greatest.games/g/shrooms",
+      "source": "Greatest Games",
+      "description": "Star battle: two mushrooms in every row, column and patch, none touching",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-shrooms.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-12",
+        "estimatedMinutes": 5,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/shrooms/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "🍄 Shrooms in",
+              "hint"
+            ],
+            "captures": {
+              "t": "Shrooms in (\\d+(?::\\d{2}){1,2})!",
+              "lvl": "\\((Easy|Medium|Hard) \\d+×\\d+",
+              "h": "(\\d+) hints? used"
+            },
+            "template": "{t} · {lvl} · {h|hint|hints}"
+          },
+          {
+            "require": [
+              "🍄 Shrooms in"
+            ],
+            "captures": {
+              "t": "Shrooms in (\\d+(?::\\d{2}){1,2})!",
+              "lvl": "\\((Easy|Medium|Hard) \\d+×\\d+"
+            },
+            "template": "{t} · {lvl}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-umbra",
+      "name": "Umbra",
+      "emoji": "🌘",
+      "url": "https://greatest.games/g/umbra",
+      "source": "Greatest Games",
+      "description": "Divide the grid into purple and green regions",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-umbra.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-08-15",
+        "estimatedMinutes": 6,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/umbra/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "🌘 Umbra in"
+            ],
+            "captures": {
+              "t": "Umbra in (\\d+(?::\\d{2}){1,2})!"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-hounds-and-hydrants",
+      "name": "Hounds & Hydrants",
+      "emoji": "🐕",
+      "url": "https://greatest.games/g/hounds-and-hydrants",
+      "source": "Greatest Games",
+      "description": "Tents and trees: one hound per hydrant, and no two hounds touch",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-hounds-and-hydrants.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-10-25",
+        "estimatedMinutes": 5,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/hounds-and-hydrants/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Hounds & Hydrants in"
+            ],
+            "captures": {
+              "t": "Hounds & Hydrants in (\\d+(?::\\d{2}){1,2})!"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-amsterdammed",
+      "name": "Amsterdammed",
+      "emoji": "🌷",
+      "url": "https://greatest.games/g/amsterdammed",
+      "source": "Greatest Games",
+      "description": "Trace one canal loop through every open square",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-amsterdammed.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-07-13",
+        "estimatedMinutes": 5,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/amsterdammed/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "🌷 Amsterdammed in"
+            ],
+            "captures": {
+              "t": "Amsterdammed in (\\d+(?::\\d{2}){1,2})!"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-nonogram",
+      "name": "Nonogram",
+      "emoji": "🧩",
+      "url": "https://greatest.games/g/nonogram",
+      "source": "Greatest Games",
+      "description": "Fill the grid from the number clues to reveal a hidden picture",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-nonogram.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-07-09",
+        "estimatedMinutes": 6,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/nonogram/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Nonogram ",
+              " pts · ⏱"
+            ],
+            "captures": {
+              "t": "pts · ⏱ (\\d+(?::\\d{2}){1,2})",
+              "lvl": "Nonogram \\d{1,2}/\\d{1,2}/\\d{4} • \\d+×\\d+ ([A-Za-z-]+)"
+            },
+            "template": "{t} · {lvl}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-sudoku",
+      "name": "Sudoku",
+      "emoji": "🔢",
+      "url": "https://greatest.games/g/sudoku",
+      "source": "Greatest Games",
+      "description": "The classic, in four difficulties",
+      "category": "Sudoku",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-sudoku.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-01",
+        "estimatedMinutes": 8,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/sudoku/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Sudoku ",
+              "Solved in"
+            ],
+            "captures": {
+              "t": "Solved in (\\d+(?::\\d{2}){1,2})",
+              "lvl": "Sudoku \\d{1,2}/\\d{1,2}/\\d{4} • (Easy|Medium|Hard|Very Hard)"
+            },
+            "template": "{t} · {lvl}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-rotato",
+      "name": "Rotato",
+      "emoji": "🔄",
+      "url": "https://greatest.games/g/rotato",
+      "source": "Greatest Games",
+      "description": "Spin blocks of tiles to put the number grid in order",
+      "category": "Numbers",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-rotato.png",
+        "primaryMetric": "par",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-09",
+        "estimatedMinutes": 3,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/rotato/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreJS": "function(t){ if(t.indexOf('greatest.games/g/rotato/')<0 && !/Rotato \\d{1,2}\\/\\d{1,2}\\/\\d{4}/.test(t)) return null; if(/Gave up after/.test(t)) return 'Gave up'; var m=t.match(/(\\d+) moves? \\u00B7 par (\\d+)/); if(!m) return null; var d=+m[1]-(+m[2]); var p=d===0?'on par':Math.abs(d)+(d<0?' under par':' over par'); var l=t.match(/Rotato \\S+ \\u2022 (Easy|Medium|Hard|Devilish)/); return l ? p+' \\u00B7 '+l[1] : p; }"
+      }
+    },
+    {
+      "id": "greatest-color-flood-odyssey",
+      "name": "Color Flood: Odyssey",
+      "emoji": "⛵",
+      "url": "https://greatest.games/g/color-flood-odyssey",
+      "source": "Greatest Games",
+      "description": "Flood the map to make an unbroken sea road home to Ithaca",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-color-flood-odyssey.png",
+        "primaryMetric": "par",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-07-25",
+        "estimatedMinutes": 4,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/color-flood-odyssey/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreJS": "function(t){ if(!/Color Flood: Odyssey \\d{1,2}\\/\\d{1,2}\\/\\d{4}/.test(t)) return null; var l=t.match(/ \\u2022 (Adrift|Stranded)\\b/); if(l) return l[1]; var m=t.match(/ \\u2022 (\\d+) moves?\\b/), p=t.match(/ par (\\d+)/); if(!m||!p) return null; var d=+m[1]-(+p[1]); return d===0?'on par':Math.abs(d)+(d<0?' under par':' over par'); }"
+      }
+    },
+    {
+      "id": "greatest-jumble",
+      "name": "Jumble",
+      "emoji": "🔀",
+      "url": "https://greatest.games/g/jumble",
+      "source": "Greatest Games",
+      "description": "Swap tiles to unscramble the word grid",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-jumble.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-01",
+        "estimatedMinutes": 3,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/jumble/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Jumble ",
+              "Out of swaps"
+            ],
+            "captures": {},
+            "template": "Out of swaps"
+          },
+          {
+            "require": [
+              "Jumble ",
+              "Solved in"
+            ],
+            "captures": {
+              "n": "Solved in (\\d+) swaps?"
+            },
+            "template": "{n|swap|swaps}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-wordly",
+      "name": "Wordly",
+      "emoji": "🔤",
+      "url": "https://greatest.games/g/wordly",
+      "source": "Greatest Games",
+      "description": "Guess the six-letter word in six tries",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-wordly.png",
+        "primaryMetric": "guesses",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "scoreMax": 6,
+        "failureAtMax": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-05-31",
+        "estimatedMinutes": 3,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/wordly/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Wordly "
+            ],
+            "captures": {
+              "g": "Wordly \\d{1,2}/\\d{1,2}/\\d{4} • ([1-6X])/6\\*"
+            },
+            "template": "{g}/6 · Hard"
+          },
+          {
+            "require": [
+              "Wordly "
+            ],
+            "captures": {
+              "g": "Wordly \\d{1,2}/\\d{1,2}/\\d{4} • ([1-6X])/6"
+            },
+            "template": "{g}/6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-chroma",
+      "name": "Chroma",
+      "emoji": "🎨",
+      "url": "https://greatest.games/g/chroma",
+      "source": "Greatest Games",
+      "description": "Mix the target colour in six tries",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-chroma.png",
+        "primaryMetric": "guesses",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "scoreMax": 6,
+        "failureAtMax": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-01",
+        "estimatedMinutes": 3,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/chroma/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Chroma ",
+              "• Hard •"
+            ],
+            "captures": {
+              "g": " • ([1-6X])/6 • "
+            },
+            "template": "{g}/6 · Hard"
+          },
+          {
+            "require": [
+              "Chroma "
+            ],
+            "captures": {
+              "g": " • ([1-6X])/6 • "
+            },
+            "template": "{g}/6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-angler",
+      "name": "Angler",
+      "emoji": "🎣",
+      "url": "https://greatest.games/g/angler",
+      "source": "Greatest Games",
+      "description": "Guess the angle in four tries or fewer",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-angler.png",
+        "primaryMetric": "guesses",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "scoreMax": 4,
+        "failureAtMax": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-05-31",
+        "estimatedMinutes": 1,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/angler/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Angler ",
+              "° off!"
+            ],
+            "captures": {},
+            "template": "X/4"
+          },
+          {
+            "require": [
+              "Angler ",
+              "Solved in"
+            ],
+            "captures": {
+              "g": "Solved in (\\d) attempts?!"
+            },
+            "template": "{g}/4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-nano-crossword",
+      "name": "The Nano Crossword",
+      "emoji": "🖍️",
+      "url": "https://greatest.games/g/nano-crossword",
+      "source": "Greatest Games",
+      "description": "The smallest crossword: solve it in seconds",
+      "category": "Crossword",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-nano-crossword.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-08-15",
+        "estimatedMinutes": 1,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/nano-crossword/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "The Nano Crossword ",
+              "• Revealed"
+            ],
+            "captures": {},
+            "template": "Revealed"
+          },
+          {
+            "require": [
+              "The Nano Crossword ",
+              "Solved in"
+            ],
+            "captures": {
+              "t": "Solved in (\\d+(?::\\d{2}){1,2})"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-mini-crossword",
+      "name": "The Mini Crossword",
+      "emoji": "✏️",
+      "url": "https://greatest.games/g/mini-crossword",
+      "source": "Greatest Games",
+      "description": "A small daily crossword",
+      "category": "Crossword",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-mini-crossword.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-15",
+        "estimatedMinutes": 2,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/mini-crossword/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "The Mini Crossword ",
+              "• Revealed"
+            ],
+            "captures": {},
+            "template": "Revealed"
+          },
+          {
+            "require": [
+              "The Mini Crossword ",
+              "Solved in"
+            ],
+            "captures": {
+              "t": "Solved in (\\d+(?::\\d{2}){1,2})"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-midi-crossword",
+      "name": "The Midi Crossword",
+      "emoji": "🖊️",
+      "url": "https://greatest.games/g/midi-crossword",
+      "source": "Greatest Games",
+      "description": "A bigger daily crossword",
+      "category": "Crossword",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-midi-crossword.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-07-15",
+        "estimatedMinutes": 6,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/midi-crossword/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "The Midi Crossword ",
+              "• Revealed"
+            ],
+            "captures": {},
+            "template": "Revealed"
+          },
+          {
+            "require": [
+              "The Midi Crossword ",
+              "Solved in"
+            ],
+            "captures": {
+              "t": "Solved in (\\d+(?::\\d{2}){1,2})"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-slideword",
+      "name": "Slideword",
+      "emoji": "↔️",
+      "url": "https://greatest.games/g/slideword",
+      "source": "Greatest Games",
+      "description": "Slide the scrambled rows to find five hidden words",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-slideword.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-10",
+        "estimatedMinutes": 4,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/slideword/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Slideword ",
+              "⬜"
+            ],
+            "captures": {},
+            "template": "Gave up"
+          },
+          {
+            "require": [
+              "Slideword ",
+              "hint"
+            ],
+            "captures": {
+              "t": "⏱️ (\\d+(?::\\d{2}){1,2})",
+              "lvl": "Slideword \\d{1,2}/\\d{1,2}/\\d{4} \\((Easy|Hard)\\)",
+              "h": "(\\d+) hints? used"
+            },
+            "template": "{t} · {lvl} · {h|hint|hints}"
+          },
+          {
+            "require": [
+              "Slideword "
+            ],
+            "captures": {
+              "t": "⏱️ (\\d+(?::\\d{2}){1,2})",
+              "lvl": "Slideword \\d{1,2}/\\d{1,2}/\\d{4} \\((Easy|Hard)\\)"
+            },
+            "template": "{t} · {lvl}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-categlorious",
+      "name": "Categlorious",
+      "emoji": "🗂️",
+      "url": "https://greatest.games/g/categlorious",
+      "source": "Greatest Games",
+      "description": "Four categories of three words, and one word that links them all",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-categlorious.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-30",
+        "estimatedMinutes": 4,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/categlorious/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Categlorious ",
+              "• Not solved"
+            ],
+            "captures": {},
+            "template": "Not solved"
+          },
+          {
+            "require": [
+              "Categlorious "
+            ],
+            "captures": {
+              "p": "Categlorious \\d{1,2}/\\d{1,2}/\\d{4} • ([\\d,]+) pts"
+            },
+            "template": "{p}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-looplink",
+      "name": "Looplink",
+      "emoji": "🔗",
+      "url": "https://greatest.games/g/looplink",
+      "source": "Greatest Games",
+      "description": "Four groups of four, with four link tiles shared between groups",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-looplink.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-25",
+        "estimatedMinutes": 4,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/looplink/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Looplink ",
+              "Not quite!"
+            ],
+            "captures": {},
+            "template": "Not solved"
+          },
+          {
+            "require": [
+              "Looplink 💛"
+            ],
+            "captures": {
+              "p": "([\\d,]+) points? • "
+            },
+            "template": "{p} · Gold"
+          },
+          {
+            "require": [
+              "Looplink 🩶"
+            ],
+            "captures": {
+              "p": "([\\d,]+) points? • "
+            },
+            "template": "{p} · Silver"
+          },
+          {
+            "require": [
+              "Looplink "
+            ],
+            "captures": {
+              "p": "([\\d,]+) points? • ",
+              "m": " • (\\d+) mistakes?"
+            },
+            "template": "{p} · {m|mistake|mistakes}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-plinkle-trivia",
+      "name": "Plinkle Trivia",
+      "emoji": "🎯",
+      "url": "https://greatest.games/g/plinkle-trivia",
+      "source": "Greatest Games",
+      "description": "Daily trivia: 80% knowledge, 20% luck",
+      "category": "Trivia",
+      "access": "Login required",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-plinkle-trivia.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "scoreMax": 375,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-11-06",
+        "estimatedMinutes": 3,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/plinkle-trivia/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Plinkle Trivia "
+            ],
+            "captures": {
+              "p": "Plinkle Trivia \\d{1,2}/\\d{1,2}/\\d{4} • ([\\d,]+) pts"
+            },
+            "template": "{p}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-zigzag",
+      "name": "Zigzag",
+      "emoji": "⚡",
+      "url": "https://greatest.games/g/zigzag",
+      "source": "Greatest Games",
+      "description": "Make words by taking one letter tile from each column",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-zigzag.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-01",
+        "estimatedMinutes": 4,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/zigzag/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Zigzag "
+            ],
+            "captures": {
+              "p": "Zigzag \\d{1,2}/\\d{1,2}/\\d{4} • ([\\d,]+) pts"
+            },
+            "template": "{p}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-wordexo",
+      "name": "Wordexo",
+      "emoji": "🐝",
+      "url": "https://greatest.games/g/wordexo",
+      "source": "Greatest Games",
+      "description": "Make as many words as you can using the centre tile",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-wordexo.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-29",
+        "estimatedMinutes": 8,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/wordexo/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Wordexo "
+            ],
+            "captures": {
+              "p": "Wordexo \\d{1,2}/\\d{1,2}/\\d{4} • ([\\d,]+) pts",
+              "r": "Wordexo \\d{1,2}/\\d{1,2}/\\d{4} • [\\d,]+ pts • ([^\\n]+)"
+            },
+            "template": "{p} · {r}"
+          },
+          {
+            "require": [
+              "Wordexo "
+            ],
+            "captures": {
+              "p": "Wordexo \\d{1,2}/\\d{1,2}/\\d{4} • ([\\d,]+) pts"
+            },
+            "template": "{p}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-droplet",
+      "name": "Droplet",
+      "emoji": "💧",
+      "url": "https://greatest.games/g/droplet",
+      "source": "Greatest Games",
+      "description": "Make words from falling letter tiles before they bury you",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-droplet.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-18",
+        "estimatedMinutes": 4,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/droplet/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Droplet "
+            ],
+            "captures": {
+              "p": "Droplet \\d{1,2}/\\d{1,2}/\\d{4} • ([\\d,]+) pts"
+            },
+            "template": "{p}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "greatest-afterglow",
+      "name": "Afterglow",
+      "emoji": "🌅",
+      "url": "https://greatest.games/g/afterglow",
+      "source": "Greatest Games",
+      "description": "Recreate five colours from memory",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/greatest-afterglow.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "scoreMax": 50,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "launchDate": "2026-06-15",
+        "estimatedMinutes": 2,
+        "archiveAccess": "recentFree:7",
+        "dateURLPattern": "https://greatest.games/g/afterglow/{yyyy}/{MM}/{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share score",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "scoreRules": [
+          {
+            "require": [
+              "Afterglow "
+            ],
+            "captures": {
+              "s": "Afterglow \\d{1,2}/\\d{1,2}/\\d{4} • (\\d+(?:\\.\\d)?)/50"
+            },
+            "template": "{s}/50"
+          }
+        ]
       }
     }
   ],
