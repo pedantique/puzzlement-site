@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-30T20:43:02Z",
+  "updated": "2026-12-01T09:46:29Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -5332,6 +5332,435 @@
               "s": "Afterglow \\d{1,2}/\\d{1,2}/\\d{4} • (\\d+(?:\\.\\d)?)/50"
             },
             "template": "{s}/50"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-hem",
+      "name": "Hem",
+      "emoji": "✂️",
+      "url": "https://justbyeye.com/#/hem",
+      "source": "Just By Eye",
+      "description": "Draw the missing edge, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-hem.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Hem complete"
+            ],
+            "captures": {
+              "s": "[Hh][Ee][Mm] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-plug",
+      "name": "Plug",
+      "emoji": "🔌",
+      "url": "https://justbyeye.com/#/plug",
+      "source": "Just By Eye",
+      "description": "Stretch it till it seats, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-plug.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Plug complete"
+            ],
+            "captures": {
+              "s": "[Pp][Ll][Uu][Gg] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-seam",
+      "name": "Seam",
+      "emoji": "〰️",
+      "url": "https://justbyeye.com/#/seam",
+      "source": "Just By Eye",
+      "description": "Continue the hidden line, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-seam.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Seam complete"
+            ],
+            "captures": {
+              "s": "[Ss][Ee][Aa][Mm] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-fold",
+      "name": "Fold",
+      "emoji": "📄",
+      "url": "https://justbyeye.com/#/fold",
+      "source": "Just By Eye",
+      "description": "Fold the marks together, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-fold.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Fold complete"
+            ],
+            "captures": {
+              "s": "[Ff][Oo][Ll][Dd] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-balance",
+      "name": "Balance",
+      "emoji": "⚖️",
+      "url": "https://justbyeye.com/#/balance",
+      "source": "Just By Eye",
+      "description": "Seat it till it balances, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-balance.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Balance complete"
+            ],
+            "captures": {
+              "s": "[Bb][Aa][Ll][Aa][Nn][Cc][Ee] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-stack",
+      "name": "Stack",
+      "emoji": "📚",
+      "url": "https://justbyeye.com/#/stack",
+      "source": "Just By Eye",
+      "description": "Put back what lay on top, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-stack.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Stack complete"
+            ],
+            "captures": {
+              "s": "[Ss][Tt][Aa][Cc][Kk] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-pour",
+      "name": "Pour",
+      "emoji": "🫗",
+      "url": "https://justbyeye.com/#/pour",
+      "source": "Just By Eye",
+      "description": "Tip the jug to the line, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-pour.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Pour complete"
+            ],
+            "captures": {
+              "s": "[Pp][Oo][Uu][Rr] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-wind",
+      "name": "Wind",
+      "emoji": "🧶",
+      "url": "https://justbyeye.com/#/wind",
+      "source": "Just By Eye",
+      "description": "Wind the cord to length, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-wind.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Wind complete"
+            ],
+            "captures": {
+              "s": "[Ww][Ii][Nn][Dd] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-bank",
+      "name": "Bank",
+      "emoji": "🎱",
+      "url": "https://justbyeye.com/#/bank",
+      "source": "Just By Eye",
+      "description": "Bank it off the cushion, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-bank.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Bank complete"
+            ],
+            "captures": {
+              "s": "[Bb][Aa][Nn][Kk] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-hang",
+      "name": "Hang",
+      "emoji": "📿",
+      "url": "https://justbyeye.com/#/hang",
+      "source": "Just By Eye",
+      "description": "Hang the bead over the stud, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-hang.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Hang complete"
+            ],
+            "captures": {
+              "s": "[Hh][Aa][Nn][Gg] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "justbyeye-smoke",
+      "name": "Smoke",
+      "emoji": "🌫️",
+      "url": "https://justbyeye.com/#/smoke",
+      "source": "Just By Eye",
+      "description": "Match the shade by eye, by eye",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/justbyeye-smoke.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 30,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-24",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "scoreShare": "none",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-24",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "Smoke complete"
+            ],
+            "captures": {
+              "s": "[Ss][Mm][Oo][Kk][Ee] [Cc][Oo][Mm][Pp][Ll][Ee][Tt][Ee]\\s*(\\d+) / 30"
+            },
+            "template": "{s}/30"
           }
         ]
       }
