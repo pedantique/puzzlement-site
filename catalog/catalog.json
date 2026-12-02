@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-01T09:46:29Z",
+  "updated": "2026-12-02T08:15:21Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -5763,6 +5763,62 @@
             "template": "{s}/30"
           }
         ]
+      }
+    },
+    {
+      "id": "alchemdle",
+      "name": "Alchemdle",
+      "emoji": "⚗️",
+      "url": "https://alchemdle.com/",
+      "source": "Indie",
+      "description": "Merge ingredients to brew the day’s target in as few merges as you can",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/alchemdle.png",
+        "primaryMetric": "par",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-30",
+        "estimatedMinutes": 3,
+        "archiveAccess": "none",
+        "shareButtonLabel": "Share result",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-30",
+          "number": 1
+        },
+        "scoreJS": "function(t){ if(!/\\uD83E\\uDDEA Alchemdle #\\d+ \\u2014 /.test(t)) return null; var m=t.match(/(\\d+)\\/(\\d+) merges/); if(!m) return null; var d=+m[1]-(+m[2]); var p=d===0?'on par':Math.abs(d)+(d<0?' under par':' over par'); var r=t.match(/\\uD83D\\uDD04 (\\d+)/); return r ? p+' \\u00B7 '+r[1]+(r[1]==='1'?' reset':' resets') : p; }"
+      }
+    },
+    {
+      "id": "alchemdle-brainrot",
+      "name": "Alchemdle Brainrot",
+      "emoji": "🧠",
+      "url": "https://alchemdle.com/?mode=brainrot",
+      "source": "Indie",
+      "description": "Alchemdle’s unhinged edition: brew the day’s meme from brain-rot ingredients",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/alchemdle-brainrot.png",
+        "primaryMetric": "par",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-30",
+        "estimatedMinutes": 3,
+        "archiveAccess": "none",
+        "shareButtonLabel": "Share result",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-30",
+          "number": 1
+        },
+        "scoreJS": "function(t){ if(!/\\uD83E\\uDDE0 Alchemdle Brainrot #\\d+ \\u2014 /.test(t)) return null; var m=t.match(/(\\d+)\\/(\\d+) merges/); if(!m) return null; var d=+m[1]-(+m[2]); var p=d===0?'on par':Math.abs(d)+(d<0?' under par':' over par'); var r=t.match(/\\uD83D\\uDD04 (\\d+)/); return r ? p+' \\u00B7 '+r[1]+(r[1]==='1'?' reset':' resets') : p; }"
       }
     }
   ],
