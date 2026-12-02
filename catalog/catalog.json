@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-02T09:59:35Z",
+  "updated": "2026-12-02T11:11:54Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -5858,6 +5858,46 @@
               "s": "howbig\\.fun Daily #\\d+\\s+(?:🟩|🟥){5} ([0-5])/5"
             },
             "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "departle",
+      "name": "Departle",
+      "emoji": "✈️",
+      "url": "https://www.departle.com/",
+      "source": "Indie",
+      "description": "Name the airport from a real departure board, in the local language",
+      "category": "Geography",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/departle.png",
+        "primaryMetric": "guesses",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "scoreMax": 5,
+        "failureAtMax": true,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-10-22",
+        "estimatedMinutes": 3,
+        "archiveAccess": "free",
+        "shareButtonLabel": "Share result",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-10-22",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "departle #"
+            ],
+            "captures": {
+              "g": "Departle #\\d+ ✈️ ([1-5X])/5"
+            },
+            "template": "{g}/5"
           }
         ]
       }
