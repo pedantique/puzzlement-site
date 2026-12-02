@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-30T20:43:02Z",
+  "updated": "2026-12-02T08:00:27Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -5332,6 +5332,45 @@
               "s": "Afterglow \\d{1,2}/\\d{1,2}/\\d{4} • (\\d+(?:\\.\\d)?)/50"
             },
             "template": "{s}/50"
+          }
+        ]
+      }
+    },
+    {
+      "id": "howbig-daily",
+      "name": "How Big Daily",
+      "emoji": "🌍",
+      "url": "https://howbig.fun/daily/",
+      "source": "Indie",
+      "description": "Five yes-or-no questions about the true size of things",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/howbig-daily.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight GMT",
+        "launchDate": "2026-11-28",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "shareButtonLabel": "Share my score",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-28",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "howbig.fun daily #"
+            ],
+            "captures": {
+              "s": "howbig\\.fun Daily #\\d+\\s+(?:🟩|🟥){5} ([0-5])/5"
+            },
+            "template": "{s}/5"
           }
         ]
       }
