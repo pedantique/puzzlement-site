@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-02T09:59:35Z",
+  "updated": "2026-12-02T20:21:04Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -5858,6 +5858,166 @@
               "s": "howbig\\.fun Daily #\\d+\\s+(?:🟩|🟥){5} ([0-5])/5"
             },
             "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "departle",
+      "name": "Departle",
+      "emoji": "✈️",
+      "url": "https://www.departle.com/",
+      "source": "Indie",
+      "description": "Name the airport from a real departure board, in the local language",
+      "category": "Geography",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/departle.png",
+        "primaryMetric": "guesses",
+        "lowerIsBetter": true,
+        "canFail": true,
+        "scoreMax": 5,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-10-22",
+        "estimatedMinutes": 3,
+        "archiveAccess": "free",
+        "shareButtonLabel": "Share result",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-10-22",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "departle #"
+            ],
+            "captures": {
+              "g": "Departle #\\d+ ✈️ ([1-5X])/5"
+            },
+            "template": "{g}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "factual",
+      "name": "Factual",
+      "emoji": "📈",
+      "url": "https://www.playfactual.com/",
+      "source": "Indie",
+      "description": "Six charts of real data: place the missing dot on each",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/factual.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 600,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-04",
+        "estimatedMinutes": 4,
+        "archiveAccess": "free",
+        "shareButtonLabel": "Share with a friend",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-04",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "playfactual.com",
+              "final score:"
+            ],
+            "captures": {
+              "s": "playfactual\\.com\\S* (?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}\\s*\\n[^\\n]*\\n\\s*Final score: (\\d+)"
+            },
+            "template": "{s}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "farfetched",
+      "name": "Far-Fetched",
+      "emoji": "📰",
+      "url": "https://farfetchedgame.com/",
+      "source": "Indie",
+      "description": "Seven weird headlines: spot the two fakes, then pin the real ones on the map",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/farfetched.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "launchDate": "2026-10-27",
+        "estimatedMinutes": 5,
+        "archiveAccess": "recentFree:5",
+        "shareButtonLabel": "Share ↗",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-10-27",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "far-fetched #",
+              "🌎"
+            ],
+            "captures": {
+              "d": "Far-Fetched #\\d+ · 🌎 (\\d+(?:\\.\\d)? k?m)\\n",
+              "t": "  (Rock-Dweller|Skimmer|Pundit|Statesman|Globalist)\\b"
+            },
+            "template": "{d} · {t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "farfetched-fill-the-blank",
+      "name": "Far-Fetched: Fill the Blank",
+      "emoji": "🔤",
+      "url": "https://farfetchedgame.com/",
+      "source": "Indie",
+      "description": "Five real headlines, each missing a word: name it before the 30-second clock runs out",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/farfetched-fill-the-blank.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "launchDate": "2026-10-27",
+        "estimatedMinutes": 3,
+        "archiveAccess": "recentFree:5",
+        "shareButtonLabel": "Share ↗",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-10-27",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "far-fetched #",
+              "fill the blank",
+              "🌎"
+            ],
+            "captures": {
+              "d": "Far-Fetched #\\d+ · Fill the Blank · 🌎 (\\d+(?:\\.\\d)? k?m)\\n",
+              "t": "  (Rock-Dweller|Skimmer|Pundit|Statesman|Globalist)\\b"
+            },
+            "template": "{d} · {t}"
           }
         ]
       }
