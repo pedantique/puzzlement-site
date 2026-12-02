@@ -5901,6 +5901,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "factual",
+      "name": "Factual",
+      "emoji": "📈",
+      "url": "https://www.playfactual.com/",
+      "source": "Indie",
+      "description": "Six charts of real data: place the missing dot on each",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/factual.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 600,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-04",
+        "estimatedMinutes": 4,
+        "archiveAccess": "free",
+        "shareButtonLabel": "Share with a friend",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-04",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "playfactual.com",
+              "final score:"
+            ],
+            "captures": {
+              "s": "playfactual\\.com\\S* (?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}\\s*\\n[^\\n]*\\n\\s*Final score: (\\d+)"
+            },
+            "template": "{s}"
+          }
+        ]
+      }
     }
   ],
   "removed": [],
