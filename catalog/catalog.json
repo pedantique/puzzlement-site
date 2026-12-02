@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-02T08:15:21Z",
+  "updated": "2026-12-02T08:15:28Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -5819,6 +5819,45 @@
           "number": 1
         },
         "scoreJS": "function(t){ if(!/\\uD83E\\uDDE0 Alchemdle Brainrot #\\d+ \\u2014 /.test(t)) return null; var m=t.match(/(\\d+)\\/(\\d+) merges/); if(!m) return null; var d=+m[1]-(+m[2]); var p=d===0?'on par':Math.abs(d)+(d<0?' under par':' over par'); var r=t.match(/\\uD83D\\uDD04 (\\d+)/); return r ? p+' \\u00B7 '+r[1]+(r[1]==='1'?' reset':' resets') : p; }"
+      }
+    },
+    {
+      "id": "howbig-daily",
+      "name": "How Big Daily",
+      "emoji": "🌍",
+      "url": "https://howbig.fun/daily/",
+      "source": "Indie",
+      "description": "Five yes-or-no questions about the true size of things",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/howbig-daily.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight GMT",
+        "launchDate": "2026-11-28",
+        "estimatedMinutes": 2,
+        "archiveAccess": "none",
+        "shareButtonLabel": "Share my score",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-11-28",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "howbig.fun daily #"
+            ],
+            "captures": {
+              "s": "howbig\\.fun Daily #\\d+\\s+(?:🟩|🟥){5} ([0-5])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
       }
     }
   ],
