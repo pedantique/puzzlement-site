@@ -5941,6 +5941,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "farfetched",
+      "name": "Far-Fetched",
+      "emoji": "📰",
+      "url": "https://farfetchedgame.com/",
+      "source": "Indie",
+      "description": "Seven weird headlines: spot the two fakes, then pin the real ones on the map",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/farfetched.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "launchDate": "2026-10-27",
+        "estimatedMinutes": 5,
+        "archiveAccess": "recentFree:5",
+        "shareButtonLabel": "Share ↗",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-10-27",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "far-fetched #",
+              "🌎"
+            ],
+            "captures": {
+              "d": "Far-Fetched #\\d+ · 🌎 (\\d+(?:\\.\\d)? k?m)\\n",
+              "t": "  (Rock-Dweller|Skimmer|Pundit|Statesman|Globalist)\\b"
+            },
+            "template": "{d} · {t}"
+          }
+        ]
+      }
     }
   ],
   "removed": [],
