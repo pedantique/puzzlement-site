@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-02T11:11:54Z",
+  "updated": "2026-12-02T11:11:55Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -5975,6 +5975,47 @@
             ],
             "captures": {
               "d": "Far-Fetched #\\d+ · 🌎 (\\d+(?:\\.\\d)? k?m)\\n",
+              "t": "  (Rock-Dweller|Skimmer|Pundit|Statesman|Globalist)\\b"
+            },
+            "template": "{d} · {t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "farfetched-fill-the-blank",
+      "name": "Far-Fetched: Fill the Blank",
+      "emoji": "🔤",
+      "url": "https://farfetchedgame.com/",
+      "source": "Indie",
+      "description": "Five real headlines, each missing a word: name it before the 30-second clock runs out",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/farfetched-fill-the-blank.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "launchDate": "2026-10-27",
+        "estimatedMinutes": 3,
+        "archiveAccess": "recentFree:5",
+        "shareButtonLabel": "Share ↗",
+        "disableSwipeBack": true,
+        "editionNumberRef": {
+          "date": "2026-10-27",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "far-fetched #",
+              "fill the blank",
+              "🌎"
+            ],
+            "captures": {
+              "d": "Far-Fetched #\\d+ · Fill the Blank · 🌎 (\\d+(?:\\.\\d)? k?m)\\n",
               "t": "  (Rock-Dweller|Skimmer|Pundit|Statesman|Globalist)\\b"
             },
             "template": "{d} · {t}"
