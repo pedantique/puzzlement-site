@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-02T20:21:04Z",
+  "updated": "2026-12-02T22:20:49Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -262,6 +262,16 @@
     },
     "smush": {
       "source": "Hank Green"
+    },
+    "murdle": {
+      "classification": {
+        "publisherCodeOverride": "MUR"
+      }
+    },
+    "mini-murdle": {
+      "classification": {
+        "publisherCodeOverride": "MUR"
+      }
     }
   },
   "added": [
