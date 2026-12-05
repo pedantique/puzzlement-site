@@ -109,6 +109,34 @@ issue, and it's live within the hour.
 It is deliberately conservative: a blank field, or one holding something the
 catalog doesn't accept, is left out rather than guessed at.
 
+## Publishers
+
+`publishers` adds a publisher, or corrects fields of one built into the app,
+without a release (app 0.5 (1) and later; older builds ignore it and show the
+puzzles under their `source` name with no logo or sign-in):
+
+```json
+"publishers": [
+  { "id": "OZ", "displayName": "The Australian", "abbreviation": "The Oz",
+    "region": "AU", "sources": ["The Australian"],
+    "homeURL": "https://www.theaustralian.com.au/games",
+    "loginURL": "https://www.theaustralian.com.au/games",
+    "logoURL": "https://puzzlement.games/img/publishers/OZ.png",
+    "signedInCookie": "subscriber_token", "hasArchiveSubscription": true }
+]
+```
+
+- `id`: 1–4 capitals or digits. A new one needs `displayName`; for a built-in
+  code (`NYT`, `GRD`…) only the fields given change.
+- `sources`: puzzles whose `source` is one of these file under this publisher.
+- `loginURL` puts it in Settings > Accounts and in synced logins. Both only
+  touch cookies on the sign-in page's own site (`theaustralian.com.au` here).
+- `signedInCookie`: the cookie whose presence means signed in, looked for on
+  that same site.
+- `logoURL`: put the logo at `img/publishers/<id>.png` (about 180px, the
+  site's apple-touch-icon). `update_catalog_snapshot.py` bundles it.
+- URLs must be https. A malformed entry is dropped on its own.
+
 ## Format
 
 ```json

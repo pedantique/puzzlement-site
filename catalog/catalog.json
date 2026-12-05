@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-04T22:32:02Z",
+  "updated": "2026-12-05T03:40:12Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -34,6 +34,22 @@
         "type": "css-display-none",
         "selector": ".google-auto-placed, ins.adsbygoogle"
       }
+    }
+  ],
+  "publishers": [
+    {
+      "id": "OZ",
+      "displayName": "The Australian",
+      "abbreviation": "The Oz",
+      "region": "AU",
+      "sources": [
+        "The Australian"
+      ],
+      "homeURL": "https://www.theaustralian.com.au/games",
+      "loginURL": "https://www.theaustralian.com.au/games",
+      "logoURL": "https://puzzlement.games/img/publishers/OZ.png",
+      "signedInCookie": "subscriber_token",
+      "hasArchiveSubscription": true
     }
   ],
   "puzzles": {
