@@ -6047,6 +6047,559 @@
           }
         ]
       }
+    },
+    {
+      "id": "oz-quick-crossword",
+      "name": "Quick Crossword",
+      "emoji": "✏️",
+      "url": "https://www.theaustralian.com.au/games/quick-crossword",
+      "source": "The Australian",
+      "description": "The Australian's daily quick crossword",
+      "category": "Crossword",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "monSat",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 8,
+        "popularityScore": 35,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-quick-crossword.png",
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/quick-crossword?puzzleId=QuickCrossword{N}_{yyyy}{MM}{dd}_0000&puzzleSeriesId=nca-quick-crossword_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "editionNumberRef": {
+          "date": "2026-12-05",
+          "number": 13940
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/quick-crossword(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this Crossword in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-times-cryptic",
+      "name": "Times Cryptic Crossword",
+      "emoji": "🕵️",
+      "url": "https://www.theaustralian.com.au/games/times-cryptic-crossword",
+      "source": "The Australian",
+      "description": "The Times cryptic, from The Australian",
+      "category": "Cryptic",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "monSat",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 30,
+        "popularityScore": 35,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-times-cryptic.png",
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/times-cryptic-crossword?puzzleId=XWD-TCRYP_{yyyy}{MM}{dd}&puzzleSeriesId=nca-times-cryptic-crossword_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/(?:sunday-times-crossword|times-cryptic-crossword)(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this Cryptic Crossword in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-sunday-times-crossword",
+      "name": "Sunday Times Crossword",
+      "emoji": "📰",
+      "url": "https://www.theaustralian.com.au/games/sunday-times-crossword",
+      "source": "The Australian",
+      "description": "The Sunday Times cryptic, posted each Saturday",
+      "category": "Cryptic",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "saturday",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 40,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-sunday-times-crossword.png",
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/sunday-times-crossword?puzzleId=XWD-STCRYP_{yyyy}{MM}{dd}&puzzleSeriesId=nca-sunday-times-crossword_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/sunday-times-crossword(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this Crossword in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-wordrow",
+      "name": "Wordrow",
+      "emoji": "🔤",
+      "url": "https://www.theaustralian.com.au/games/wordrow",
+      "source": "The Australian",
+      "description": "Uncover the word of the day",
+      "category": "Word",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "guesses",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 4,
+        "popularityScore": 35,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-wordrow.png",
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/wordrow?puzzleId=wordrow_copy-{yyyy}{MM}{dd}&puzzleSeriesId=nca-wordrow_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/wordrow(?![\\w\\/-])/i.test(t)) return null; if(!/solved this Wordrow/i.test(t)) return null; var rows=t.split(/\\n/).map(function(l){return Array.from(l.replace(/[\\uFE0F\\s]/g,''));}).filter(function(r){return r.length>0 && r.every(function(c){return '\\u26AB\\uD83D\\uDFE2\\uD83D\\uDFE1\\uD83D\\uDFE9\\uD83D\\uDFE8\\u2B1B\\u2B1C'.indexOf(c)>=0;});}); if(!rows.length) return null; var last=rows[rows.length-1]; var won=last.every(function(c){return c==='\\uD83D\\uDFE2'||c==='\\uD83D\\uDFE9';}); return (won ? rows.length : 'X')+'/6'; }"
+      }
+    },
+    {
+      "id": "oz-circuit-breaker",
+      "name": "Circuit Breaker",
+      "emoji": "🔌",
+      "url": "https://www.theaustralian.com.au/games/circuit-breaker",
+      "source": "The Australian",
+      "description": "How many words can you find?",
+      "category": "Word",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 8,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-circuit-breaker.png",
+        "launchDate": "2026-11-28",
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/circuit-breaker(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this Word Flower in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-daily-quiz",
+      "name": "Daily Quiz",
+      "emoji": "❓",
+      "url": "https://www.theaustralian.com.au/games/daily-quiz",
+      "source": "The Australian",
+      "description": "Ten questions on the news and more",
+      "category": "Trivia",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 4,
+        "popularityScore": 35,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-daily-quiz.png",
+        "scoreMax": 10,
+        "launchDate": "2026-11-28"
+      }
+    },
+    {
+      "id": "oz-code-cracker",
+      "name": "Code-Cracker",
+      "emoji": "🔐",
+      "url": "https://www.theaustralian.com.au/games/code-cracker",
+      "source": "The Australian",
+      "description": "Crack the number code, one letter at a time",
+      "category": "Word",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 10,
+        "popularityScore": 30,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-code-cracker.png",
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/code-cracker?puzzleId=taus-codeword-{yyyy}{MM}{dd}&puzzleSeriesId=nca-code-cracker_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/code-cracker(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this [^.\\n]+? in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-sudoku-easy",
+      "name": "Sudoku: Easy",
+      "emoji": "🔢",
+      "url": "https://www.theaustralian.com.au/games/sudoku/easy",
+      "source": "The Australian",
+      "description": "Classic sudoku, easy",
+      "category": "Sudoku",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 5,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-sudoku.png",
+        "variantPill": {
+          "label": "E",
+          "position": "top",
+          "colorName": "green"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/sudoku/easy?puzzleId=taus-sudoku-easy-{yyyy}{MM}{dd}&puzzleSeriesId=nca-sudoku-easy_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "variant": "Easy",
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/sudoku\\/easy(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this [^.\\n]+? in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-sudoku-moderate",
+      "name": "Sudoku: Moderate",
+      "emoji": "🔢",
+      "url": "https://www.theaustralian.com.au/games/sudoku/moderate",
+      "source": "The Australian",
+      "description": "Classic sudoku, moderate",
+      "category": "Sudoku",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 10,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-sudoku.png",
+        "variantPill": {
+          "label": "M",
+          "position": "top",
+          "colorName": "orange"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/sudoku/moderate?puzzleId=taus-sudoku-medium-{yyyy}{MM}{dd}&puzzleSeriesId=nca-sudoku-moderate_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "variant": "Moderate",
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/sudoku\\/moderate(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this [^.\\n]+? in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-sudoku-tough",
+      "name": "Sudoku: Tough",
+      "emoji": "🔢",
+      "url": "https://www.theaustralian.com.au/games/sudoku/tough",
+      "source": "The Australian",
+      "description": "Classic sudoku, tough",
+      "category": "Sudoku",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 20,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-sudoku.png",
+        "variantPill": {
+          "label": "H",
+          "position": "top",
+          "colorName": "red"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/sudoku/tough?puzzleId=taus-sudoku-hard-{yyyy}{MM}{dd}&puzzleSeriesId=nca-sudoku-tough_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "variant": "Tough",
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/sudoku\\/tough(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this [^.\\n]+? in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-killer-sudoku-easy",
+      "name": "Killer Sudoku: Easy",
+      "emoji": "🔪",
+      "url": "https://www.theaustralian.com.au/games/sudoku/killer/easy",
+      "source": "The Australian",
+      "description": "Sudoku with sum cages, easy",
+      "category": "Sudoku",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 10,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-killer-sudoku.png",
+        "variantPill": {
+          "label": "E",
+          "position": "top",
+          "colorName": "green"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/sudoku/killer/easy?puzzleId=taus-ksudoku-easy-{yyyy}{MM}{dd}&puzzleSeriesId=nca-sudoku-killer-easy_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "variant": "Easy",
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/sudoku\\/killer\\/easy(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this [^.\\n]+? in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-killer-sudoku",
+      "name": "Killer Sudoku: Medium",
+      "emoji": "🔪",
+      "url": "https://www.theaustralian.com.au/games/sudoku/killer/medium",
+      "source": "The Australian",
+      "description": "Sudoku with sum cages, medium",
+      "category": "Sudoku",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 15,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-killer-sudoku.png",
+        "variantPill": {
+          "label": "M",
+          "position": "top",
+          "colorName": "orange"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/sudoku/killer/medium?puzzleId=taus-ksudoku-medium-{yyyy}{MM}{dd}&puzzleSeriesId=nca-sudoku-killer-medium_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "variant": "Medium",
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/sudoku\\/killer\\/medium(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this [^.\\n]+? in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-killer-sudoku-hard",
+      "name": "Killer Sudoku: Hard",
+      "emoji": "🔪",
+      "url": "https://www.theaustralian.com.au/games/sudoku/killer/hard",
+      "source": "The Australian",
+      "description": "Sudoku with sum cages, hard",
+      "category": "Sudoku",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 25,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-killer-sudoku.png",
+        "variantPill": {
+          "label": "H",
+          "position": "top",
+          "colorName": "red"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/sudoku/killer/hard?puzzleId=taus-ksudoku-hard-{yyyy}{MM}{dd}&puzzleSeriesId=nca-sudoku-killer-hard_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "variant": "Hard",
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/sudoku\\/killer\\/hard(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this [^.\\n]+? in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-kenken-4x4",
+      "name": "KenKen: 4x4",
+      "emoji": "➃",
+      "url": "https://www.theaustralian.com.au/games/kenken/4x4/",
+      "source": "The Australian",
+      "description": "The Australian's own daily KenKen, 4×4",
+      "category": "Numbers",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 3,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-kenken-4x4.png",
+        "variantPill": {
+          "label": "4×4",
+          "position": "top",
+          "colorName": "green"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/kenken/4x4?puzzleId=taus-kenken-4-{yyyy}{MM}{dd}&puzzleSeriesId=nca-kenken-4x4_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/kenken\\/4x4(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this KenKen in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-kenken-6x6",
+      "name": "KenKen: 6x6",
+      "emoji": "➅",
+      "url": "https://www.theaustralian.com.au/games/kenken/6x6/",
+      "source": "The Australian",
+      "description": "The Australian's own daily KenKen, 6×6",
+      "category": "Numbers",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 8,
+        "popularityScore": 25,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-kenken-6x6.png",
+        "variantPill": {
+          "label": "6×6",
+          "position": "top",
+          "colorName": "orange"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/kenken/6x6?puzzleId=taus-kenken-6-{yyyy}{MM}{dd}&puzzleSeriesId=nca-kenken-6x6_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/kenken\\/6x6(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this KenKen in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "oz-kenken-7x7",
+      "name": "KenKen: 7x7",
+      "emoji": "➆",
+      "url": "https://www.theaustralian.com.au/games/kenken/7x7/",
+      "source": "The Australian",
+      "description": "The Australian's own daily KenKen, 7×7",
+      "category": "Numbers",
+      "access": "Paid sub required",
+      "classification": {
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "cadence": "daily",
+        "archiveAccess": "subscriptionRequired",
+        "estimatedMinutes": 12,
+        "popularityScore": 20,
+        "resetTime": "Midnight Sydney",
+        "loginBenefit": true,
+        "loginPromptTiming": "atStart",
+        "scoreShare": "none",
+        "iconURL": "https://puzzlement.games/img/icons/oz-kenken-7x7.png",
+        "variantPill": {
+          "label": "7×7",
+          "position": "top",
+          "colorName": "red"
+        },
+        "launchDate": "2026-11-28",
+        "dateURLPattern": "https://www.theaustralian.com.au/games/kenken/7x7?puzzleId=taus-kenken-7-{yyyy}{MM}{dd}&puzzleSeriesId=nca-kenken-7x7_theaustralian_taus",
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "Australia/Sydney",
+          "isNextDayRelease": false
+        },
+        "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/kenken\\/7x7(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this KenKen in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
     }
   ],
   "removed": [],
