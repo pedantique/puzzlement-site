@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-05T03:40:12Z",
+  "updated": "2026-12-07T10:29:42Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -4238,6 +4238,130 @@
           "number": 1
         },
         "scoreJS": "function(t){ var m=t.match(/Dialect #\\d+ \\/ (\\d+:\\d{2})/); if(!m) return null; var l=t.split(/\\r?\\n/).map(function(x){return x.trim();}).filter(function(x){return /^(?:\\uD83D[\\uDFE9\\uDFE5])+$/.test(x);})[0]; if(!l) return m[1]; var q=l.match(/\\uD83D[\\uDFE9\\uDFE5]/g), g=(l.match(/\\uD83D\\uDFE9/g)||[]).length; return m[1]+' \\u00B7 '+g+'/'+q.length; }"
+      }
+    },
+    {
+      "id": "perdiem-whereabouts",
+      "name": "Whereabouts",
+      "emoji": "📍",
+      "url": "https://perdiem.games/whereabouts",
+      "source": "PerDiem Games",
+      "description": "Drop a pin for three places with no right answer, then see how close you landed to everyone else",
+      "category": "Geography",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/perdiem-whereabouts.png",
+        "primaryMetric": "passFail",
+        "lowerIsBetter": false,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-23",
+        "estimatedMinutes": 2,
+        "archiveAccess": "free",
+        "dateURLPattern": "https://perdiem.games/whereabouts?date={yyyy}-{MM}-{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share Your Results",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "editionNumberRef": {
+          "date": "2026-11-23",
+          "number": 1
+        },
+        "scoreJS": "function(t){ if(!/Whereabouts #\\d+/.test(t)) return null; var l=t.split(/\\r?\\n/).map(function(x){return x.trim();}).filter(function(x){return /^(?:\\uD83C\\uDFAF|\\uD83D[\\uDFE2\\uDFE1\\uDFE0\\uDD34])+$/.test(x);})[0]; return l || null; }"
+      }
+    },
+    {
+      "id": "perdiem-huddle",
+      "name": "Huddle",
+      "emoji": "🐝",
+      "url": "https://perdiem.games/huddle",
+      "source": "PerDiem Games",
+      "description": "Fill the hexagons the numbers are counting",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/perdiem-huddle.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-23",
+        "estimatedMinutes": 4,
+        "archiveAccess": "free",
+        "dateURLPattern": "https://perdiem.games/huddle?date={yyyy}-{MM}-{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share Your Results",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "editionNumberRef": {
+          "date": "2026-11-23",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "huddle #"
+            ],
+            "captures": {
+              "t": "Huddle #\\d+ / \\d+ hexagons / (\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "perdiem-spillway",
+      "name": "Spillway",
+      "emoji": "💧",
+      "url": "https://perdiem.games/spillway",
+      "source": "PerDiem Games",
+      "description": "Turn the rooms to steer ink, blend colors, and fill every room",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/perdiem-spillway.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-11-23",
+        "estimatedMinutes": 4,
+        "archiveAccess": "free",
+        "dateURLPattern": "https://perdiem.games/spillway?date={yyyy}-{MM}-{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Share Your Results",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "editionNumberRef": {
+          "date": "2026-11-23",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "spillway #",
+              "hint"
+            ],
+            "captures": {
+              "t": "Spillway #\\d+ / (\\d+:\\d{2})",
+              "n": "Spillway #\\d+ / \\d+:\\d{2} / (\\d+) hints?"
+            },
+            "template": "{t} · {n|hint|hints}"
+          },
+          {
+            "require": [
+              "spillway #"
+            ],
+            "captures": {
+              "t": "Spillway #\\d+ / (\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          }
+        ]
       }
     },
     {
