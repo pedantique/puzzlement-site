@@ -6804,6 +6804,137 @@
         },
         "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/kenken\\/7x7(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this KenKen in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
       }
+    },
+    {
+      "id": "puzzlist-waffle",
+      "name": "Waffle",
+      "emoji": "🧇",
+      "url": "https://wafflegame.net",
+      "source": "Puzzlist",
+      "description": "Swap letters to fix six words in a waffle-shaped grid, with only 15 swaps",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-waffle.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight GMT",
+        "launchDate": "2022-02-13",
+        "estimatedMinutes": 5,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2026-12-07",
+          "number": 1781
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#waffle"
+            ],
+            "captures": {
+              "s": "#waffle\\d+ ([0-5X])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puzzlist-onewordsearch",
+      "name": "One Word Search",
+      "emoji": "🔎",
+      "url": "https://puzzlist.com/onewordsearch",
+      "source": "Puzzlist",
+      "description": "Find the five-letter word hidden in a small word search",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-onewordsearch.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2024-02-21",
+        "estimatedMinutes": 3,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2024-02-21",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#ows"
+            ],
+            "captures": {
+              "s": "#ows\\d+ 🔎 ([0-5])/5",
+              "t": "#ows\\d+ 🔎 [0-5]/5 \\(0?(\\d+:\\d{2})\\)"
+            },
+            "template": "{s}/5 · {t}"
+          },
+          {
+            "require": [
+              "#ows"
+            ],
+            "captures": {
+              "s": "#ows\\d+ 🔎 ([0-5])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puzzlist-stackdown",
+      "name": "Stackdown",
+      "emoji": "📚",
+      "url": "https://puzzlist.com/stackdown",
+      "source": "Puzzlist",
+      "description": "Unpick a pile of overlapping letter tiles to spell the hidden words",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-stackdown.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2025-03-12",
+        "estimatedMinutes": 4,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2025-03-12",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#stack"
+            ],
+            "captures": {
+              "s": "#stack\\d+ ([0-5])/5",
+              "t": "⏱️ ((?:\\d+h )?(?:\\d+m )?\\d+s)"
+            },
+            "template": "{s}/5 · {t}"
+          },
+          {
+            "require": [
+              "#stack"
+            ],
+            "captures": {
+              "s": "#stack\\d+ ([0-5])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
     }
   ],
   "removed": [],
