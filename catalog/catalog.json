@@ -6843,6 +6843,80 @@
       }
     },
     {
+      "id": "puzzlist-deluxewaffle",
+      "name": "Deluxe Waffle",
+      "emoji": "🧇",
+      "url": "https://wafflegame.net/deluxe",
+      "source": "Puzzlist",
+      "description": "A bigger weekly Waffle: swap letters to fix eight words, in 25 swaps or fewer",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-deluxewaffle.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": true,
+        "cadence": "monday",
+        "resetTime": "Midnight GMT",
+        "launchDate": "2022-05-30",
+        "estimatedMinutes": 10,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2026-12-07",
+          "number": 237
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#deluxewaffle"
+            ],
+            "captures": {
+              "s": "#deluxewaffle\\d+ ([0-5X])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puzzlist-numberwaffle",
+      "name": "Number Waffle",
+      "emoji": "🔢",
+      "url": "https://wafflegame.net/numberwaffle",
+      "source": "Puzzlist",
+      "description": "Waffle with digits: swap tiles until every row and column is right, in 20 swaps or fewer",
+      "category": "Numbers",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-numberwaffle.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight GMT",
+        "launchDate": "2026-03-11",
+        "estimatedMinutes": 8,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2026-03-11",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#numble"
+            ],
+            "captures": {
+              "s": "#numble\\d+ ([0-5X])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
       "id": "puzzlist-onewordsearch",
       "name": "One Word Search",
       "emoji": "🔎",
