@@ -326,6 +326,27 @@
       "classification": {
         "publisherCodeOverride": "MUR"
       }
+    },
+    "waffle": {
+      "source": "Puzzlist",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-waffle.png",
+        "editionNumberRef": {
+          "date": "2026-12-07",
+          "number": 1781
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#waffle"
+            ],
+            "captures": {
+              "s": "#waffle\\d+ ([0-5X])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
     }
   },
   "added": [
@@ -6803,43 +6824,6 @@
           "isNextDayRelease": false
         },
         "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/kenken\\/7x7(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this KenKen in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
-      }
-    },
-    {
-      "id": "puzzlist-waffle",
-      "name": "Waffle",
-      "emoji": "🧇",
-      "url": "https://wafflegame.net",
-      "source": "Puzzlist",
-      "description": "Swap letters to fix six words in a waffle-shaped grid, with only 15 swaps",
-      "category": "Word",
-      "access": "Free",
-      "classification": {
-        "iconURL": "https://puzzlement.games/img/icons/puzzlist-waffle.png",
-        "primaryMetric": "points",
-        "lowerIsBetter": false,
-        "scoreMax": 5,
-        "canFail": true,
-        "cadence": "daily",
-        "resetTime": "Midnight GMT",
-        "launchDate": "2022-02-13",
-        "estimatedMinutes": 5,
-        "shareButtonLabel": "SHARE",
-        "editionNumberRef": {
-          "date": "2026-12-07",
-          "number": 1781
-        },
-        "scoreRules": [
-          {
-            "require": [
-              "#waffle"
-            ],
-            "captures": {
-              "s": "#waffle\\d+ ([0-5X])/5"
-            },
-            "template": "{s}/5"
-          }
-        ]
       }
     },
     {
