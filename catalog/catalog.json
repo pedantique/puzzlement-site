@@ -7003,6 +7003,69 @@
           }
         ]
       }
+    },
+    {
+      "id": "mosaicdoku",
+      "name": "MosaicDoku",
+      "emoji": "🎨",
+      "url": "https://mosaicdoku.com/",
+      "source": "Phthalo & Co.",
+      "description": "Place one token in every row, every column and every color. Harder through the week.",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/mosaicdoku.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "launchDate": "2026-12-07",
+        "estimatedMinutes": 3,
+        "archiveAccess": "free",
+        "dateURLPattern": "https://mosaicdoku.com/?daily={yyyy}-{MM}-{dd}",
+        "isArchiveOnlyDateURL": true,
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "shareButtonLabel": "Share",
+        "loginBenefit": false,
+        "scoreRules": [
+          {
+            "require": [
+              "mosaicdoku ·",
+              "no hints"
+            ],
+            "captures": {
+              "t": "⏱️?\\s*(\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          },
+          {
+            "require": [
+              "mosaicdoku ·",
+              "hint"
+            ],
+            "captures": {
+              "t": "⏱️?\\s*(\\d+:\\d{2})",
+              "n": "💡\\s*(\\d+) [Hh]ints?"
+            },
+            "template": "{t} · {n|hint|hints}"
+          },
+          {
+            "require": [
+              "mosaicdoku ·"
+            ],
+            "captures": {
+              "t": "⏱️?\\s*(\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
     }
   ],
   "removed": [],
