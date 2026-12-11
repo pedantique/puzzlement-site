@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11T21:51:06Z",
+  "updated": "2026-12-11T23:26:27Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -50,6 +50,16 @@
       "logoURL": "https://puzzlement.games/img/publishers/OZ.png",
       "signedInCookie": "subscriber_token",
       "hasArchiveSubscription": true
+    },
+    {
+      "id": "PZL",
+      "displayName": "Puzzlist",
+      "abbreviation": "Puzzlist",
+      "sources": [
+        "Puzzlist"
+      ],
+      "homeURL": "https://puzzlist.com",
+      "logoURL": "https://puzzlement.games/img/publishers/PZL.png"
     }
   ],
   "puzzles": {
