@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11T21:51:06Z",
+  "updated": "2026-12-11T23:26:27Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -50,6 +50,16 @@
       "logoURL": "https://puzzlement.games/img/publishers/OZ.png",
       "signedInCookie": "subscriber_token",
       "hasArchiveSubscription": true
+    },
+    {
+      "id": "PZL",
+      "displayName": "Puzzlist",
+      "abbreviation": "Puzzlist",
+      "sources": [
+        "Puzzlist"
+      ],
+      "homeURL": "https://puzzlist.com",
+      "logoURL": "https://puzzlement.games/img/publishers/PZL.png"
     }
   ],
   "puzzles": {
@@ -325,6 +335,27 @@
     "mini-murdle": {
       "classification": {
         "publisherCodeOverride": "MUR"
+      }
+    },
+    "waffle": {
+      "source": "Puzzlist",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-waffle.png",
+        "editionNumberRef": {
+          "date": "2026-12-07",
+          "number": 1781
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#waffle"
+            ],
+            "captures": {
+              "s": "#waffle\\d+ ([0-5X])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
       }
     }
   },
@@ -6803,6 +6834,174 @@
           "isNextDayRelease": false
         },
         "scoreJS": "function(t){ if(!/theaustralian\\.com\\.au\\/games\\/kenken\\/7x7(?![\\w\\/-])/i.test(t)) return null; var m=t.match(/solved this KenKen in\\s+(?:(\\d+)\\s+hours?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+minutes?,?\\s*(?:and\\s+)?)?(?:(\\d+)\\s+seconds?)?/i); if(!m||!(m[1]||m[2]||m[3])) return null; var h=+(m[1]||0),mi=+(m[2]||0),s=+(m[3]||0); return h ? h+'h '+mi+'m '+s+'s' : (mi ? mi+'m '+s+'s' : s+'s'); }"
+      }
+    },
+    {
+      "id": "puzzlist-deluxewaffle",
+      "name": "Deluxe Waffle",
+      "emoji": "🧇",
+      "url": "https://wafflegame.net/deluxe",
+      "source": "Puzzlist",
+      "description": "A bigger weekly Waffle: swap letters to fix eight words, in 25 swaps or fewer",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-deluxewaffle.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": true,
+        "cadence": "monday",
+        "resetTime": "Midnight GMT",
+        "launchDate": "2022-05-30",
+        "estimatedMinutes": 10,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2026-12-07",
+          "number": 237
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#deluxewaffle"
+            ],
+            "captures": {
+              "s": "#deluxewaffle\\d+ ([0-5X])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puzzlist-numberwaffle",
+      "name": "Number Waffle",
+      "emoji": "🔢",
+      "url": "https://wafflegame.net/numberwaffle",
+      "source": "Puzzlist",
+      "description": "Waffle with digits: swap tiles until every row and column is right, in 20 swaps or fewer",
+      "category": "Numbers",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-numberwaffle.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": true,
+        "cadence": "daily",
+        "resetTime": "Midnight GMT",
+        "launchDate": "2026-03-11",
+        "estimatedMinutes": 8,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2026-03-11",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#numble"
+            ],
+            "captures": {
+              "s": "#numble\\d+ ([0-5X])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puzzlist-onewordsearch",
+      "name": "One Word Search",
+      "emoji": "🔎",
+      "url": "https://puzzlist.com/onewordsearch",
+      "source": "Puzzlist",
+      "description": "Find the five-letter word hidden in a small word search",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-onewordsearch.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2024-02-21",
+        "estimatedMinutes": 3,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2024-02-21",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#ows"
+            ],
+            "captures": {
+              "s": "#ows\\d+ 🔎 ([0-5])/5",
+              "t": "#ows\\d+ 🔎 [0-5]/5 \\(0?(\\d+:\\d{2})\\)"
+            },
+            "template": "{s}/5 · {t}"
+          },
+          {
+            "require": [
+              "#ows"
+            ],
+            "captures": {
+              "s": "#ows\\d+ 🔎 ([0-5])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "puzzlist-stackdown",
+      "name": "Stackdown",
+      "emoji": "📚",
+      "url": "https://puzzlist.com/stackdown",
+      "source": "Puzzlist",
+      "description": "Unpick a pile of overlapping letter tiles to spell the hidden words",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/puzzlist-stackdown.png",
+        "primaryMetric": "points",
+        "lowerIsBetter": false,
+        "scoreMax": 5,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2025-03-12",
+        "estimatedMinutes": 4,
+        "shareButtonLabel": "SHARE",
+        "editionNumberRef": {
+          "date": "2025-03-12",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "#stack"
+            ],
+            "captures": {
+              "s": "#stack\\d+ ([0-5])/5",
+              "t": "⏱️ ((?:\\d+h )?(?:\\d+m )?\\d+s)"
+            },
+            "template": "{s}/5 · {t}"
+          },
+          {
+            "require": [
+              "#stack"
+            ],
+            "captures": {
+              "s": "#stack\\d+ ([0-5])/5"
+            },
+            "template": "{s}/5"
+          }
+        ]
       }
     }
   ],
