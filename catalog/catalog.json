@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11T23:26:27Z",
+  "updated": "2026-12-11T23:51:18Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -60,6 +60,16 @@
       ],
       "homeURL": "https://puzzlist.com",
       "logoURL": "https://puzzlement.games/img/publishers/PZL.png"
+    },
+    {
+      "id": "PHT",
+      "displayName": "Phthalo & Co.",
+      "abbreviation": "Phthalo",
+      "sources": [
+        "Phthalo & Co."
+      ],
+      "homeURL": "https://phthaloand.co",
+      "logoURL": "https://puzzlement.games/img/publishers/PHT.png"
     }
   ],
   "puzzles": {
@@ -2793,7 +2803,7 @@
       "name": "Metro Maneuver",
       "emoji": "🚇",
       "url": "https://metromaneuver.com/",
-      "source": "Indie",
+      "source": "Phthalo & Co.",
       "description": "Draw metro lines across a city map to pick up the most riders",
       "category": "Logic",
       "access": "Free",
@@ -7039,6 +7049,9 @@
               "mosaicdoku ·",
               "no hints"
             ],
+            "reject": [
+              "bonus"
+            ],
             "captures": {
               "t": "⏱️?\\s*(\\d+:\\d{2})"
             },
@@ -7048,6 +7061,9 @@
             "require": [
               "mosaicdoku ·",
               "hint"
+            ],
+            "reject": [
+              "bonus"
             ],
             "captures": {
               "t": "⏱️?\\s*(\\d+:\\d{2})",
@@ -7059,12 +7075,16 @@
             "require": [
               "mosaicdoku ·"
             ],
+            "reject": [
+              "bonus"
+            ],
             "captures": {
               "t": "⏱️?\\s*(\\d+:\\d{2})"
             },
             "template": "{t}"
           }
-        ]
+        ],
+        "disableSwipeBack": true
       }
     }
   ],
