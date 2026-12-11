@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-07T10:29:42Z",
+  "updated": "2026-12-10T12:57:17Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -2794,6 +2794,48 @@
           {
             "require": [
               "rounds #"
+            ],
+            "captures": {
+              "t": "#\\d+\\s*·\\s*(\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lieofsight-hose",
+      "name": "Dad’s Garden Hose",
+      "emoji": "🌼",
+      "url": "https://lieofsight.com/hose",
+      "source": "The Fibbersons",
+      "description": "Turn Dad’s hose pieces so every one of Grandma’s flower beds gets water. Keep Fibs dry.",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/lieofsight-hose.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "launchDate": "2026-12-07",
+        "estimatedMinutes": 2,
+        "archiveAccess": "free",
+        "dateURLPattern": "https://lieofsight.com/hose?day={yyyy}-{MM}-{dd}",
+        "isArchiveOnlyDateURL": true,
+        "shareButtonLabel": "Challenge a friend",
+        "disableSwipeBack": true,
+        "loginBenefit": true,
+        "loginPromptTiming": "anytime",
+        "editionNumberRef": {
+          "date": "2026-12-07",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "garden hose #"
             ],
             "captures": {
               "t": "#\\d+\\s*·\\s*(\\d+:\\d{2})"
