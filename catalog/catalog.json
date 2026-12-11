@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11T23:26:27Z",
+  "updated": "2026-12-11T23:51:18Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -60,6 +60,16 @@
       ],
       "homeURL": "https://puzzlist.com",
       "logoURL": "https://puzzlement.games/img/publishers/PZL.png"
+    },
+    {
+      "id": "PHT",
+      "displayName": "Phthalo & Co.",
+      "abbreviation": "Phthalo",
+      "sources": [
+        "Phthalo & Co."
+      ],
+      "homeURL": "https://phthaloand.co",
+      "logoURL": "https://puzzlement.games/img/publishers/PHT.png"
     }
   ],
   "puzzles": {
@@ -2793,7 +2803,7 @@
       "name": "Metro Maneuver",
       "emoji": "🚇",
       "url": "https://metromaneuver.com/",
-      "source": "Indie",
+      "source": "Phthalo & Co.",
       "description": "Draw metro lines across a city map to pick up the most riders",
       "category": "Logic",
       "access": "Free",
@@ -7002,6 +7012,79 @@
             "template": "{s}/5"
           }
         ]
+      }
+    },
+    {
+      "id": "mosaicdoku",
+      "name": "MosaicDoku",
+      "emoji": "🎨",
+      "url": "https://mosaicdoku.com/",
+      "source": "Phthalo & Co.",
+      "description": "Place one token in every row, every column and every color. Harder through the week.",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/mosaicdoku.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight ET",
+        "launchDate": "2026-12-07",
+        "estimatedMinutes": 3,
+        "archiveAccess": "free",
+        "dateURLPattern": "https://mosaicdoku.com/?daily={yyyy}-{MM}-{dd}",
+        "isArchiveOnlyDateURL": true,
+        "dateURLReset": {
+          "hour": 0,
+          "minute": 0,
+          "timezone": "America/New_York",
+          "isNextDayRelease": false
+        },
+        "shareButtonLabel": "Share",
+        "loginBenefit": false,
+        "scoreRules": [
+          {
+            "require": [
+              "mosaicdoku ·",
+              "no hints"
+            ],
+            "reject": [
+              "bonus"
+            ],
+            "captures": {
+              "t": "⏱️?\\s*(\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          },
+          {
+            "require": [
+              "mosaicdoku ·",
+              "hint"
+            ],
+            "reject": [
+              "bonus"
+            ],
+            "captures": {
+              "t": "⏱️?\\s*(\\d+:\\d{2})",
+              "n": "💡\\s*(\\d+) [Hh]ints?"
+            },
+            "template": "{t} · {n|hint|hints}"
+          },
+          {
+            "require": [
+              "mosaicdoku ·"
+            ],
+            "reject": [
+              "bonus"
+            ],
+            "captures": {
+              "t": "⏱️?\\s*(\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          }
+        ],
+        "disableSwipeBack": true
       }
     }
   ],
