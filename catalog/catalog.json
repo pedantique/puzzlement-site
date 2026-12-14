@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14T11:22:02Z",
+  "updated": "2026-12-14T20:17:01Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -7080,6 +7080,56 @@
             ],
             "captures": {
               "t": "⏱️?\\s*(\\d+:\\d{2})"
+            },
+            "template": "{t}"
+          }
+        ],
+        "disableSwipeBack": true
+      }
+    },
+    {
+      "id": "dailygametrain",
+      "name": "Daily Game Train",
+      "emoji": "🚂",
+      "url": "https://www.dailygametrain.com/",
+      "source": "Indie",
+      "description": "Five quick puzzles raced back to back against one clock",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "iconURL": "https://puzzlement.games/img/icons/dailygametrain.png",
+        "primaryMetric": "time",
+        "lowerIsBetter": true,
+        "canFail": false,
+        "cadence": "daily",
+        "resetTime": "Midnight PT",
+        "launchDate": "2026-01-01",
+        "estimatedMinutes": 8,
+        "archiveAccess": "free",
+        "scoreShare": "none",
+        "loginBenefit": true,
+        "editionNumberRef": {
+          "date": "2026-01-01",
+          "number": 1
+        },
+        "scoreRules": [
+          {
+            "require": [
+              "your race, complete",
+              "5 of 5 games complete"
+            ],
+            "captures": {
+              "t": "playing \\+ \\d+s penalties = (\\d+:\\d{2}|\\d+s) total"
+            },
+            "template": "{t}"
+          },
+          {
+            "require": [
+              "your race, complete",
+              "5 of 5 games complete"
+            ],
+            "captures": {
+              "t": "(\\d+:\\d{2}|\\d+s)\\s*5 OF 5 GAMES COMPLETE"
             },
             "template": "{t}"
           }
