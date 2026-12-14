@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-11T23:51:18Z",
+  "updated": "2026-12-14T11:22:02Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -7095,6 +7095,11 @@
       "start": "2026-11-23",
       "review": "Two words are missing the same three letters. Find the three that fit both. As a line slides down the screen, more words appear as clues, so waiting makes it easier but costs you. See if you can beat the clock.",
       "image": "https://puzzlement.games/img/featured/triplet.jpg"
+    },
+    {
+      "puzzle": "linkedin-sumbreak",
+      "start": "2026-12-14",
+      "review": "LinkedIn’s newest daily puzzle. Drag a number onto a matching neighbour to merge them, and keep going until only one cell is left. It looks easy, but the order you merge in decides whether you get there. Free to play, with a LinkedIn login."
     }
   ]
 }
