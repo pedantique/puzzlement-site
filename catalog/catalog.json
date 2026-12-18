@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18T11:19:05Z",
+  "updated": "2026-12-18T20:14:22Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -557,7 +557,7 @@
         "lowerIsBetter": true,
         "minimumPlausibleSeconds": 10,
         "scoreShare": "none",
-        "cadence": "sporadic",
+        "cadence": "wednesday",
         "archiveAccess": "subscriptionRequired",
         "estimatedMinutes": 4,
         "popularityScore": 50,
@@ -575,7 +575,8 @@
         "variantPill": {
           "label": "Sixy"
         },
-        "iconURL": "https://puzzlement.games/img/icons/sudoku-sixy.png"
+        "iconURL": "https://puzzlement.games/img/icons/sudoku-sixy.png",
+        "usesWeeklyDropLabel": true
       }
     },
     {
