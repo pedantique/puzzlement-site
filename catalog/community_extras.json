@@ -635,5 +635,21 @@
         "number": 1
       }
     }
+  },
+  {
+    "id": "community-wordweb",
+    "name": "WordWeb",
+    "emoji": "🔤",
+    "url": "https://randomlittlepuzzles.com/word-web/",
+    "source": "Community",
+    "description": "Connect the day's words by changing one letter at a time while using as few words as possible",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight local",
+      "popularityScore": 1,
+      "scoreShare": "none"
+    }
   }
 ]

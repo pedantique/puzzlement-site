@@ -75,7 +75,7 @@ the workflow's "Validate JSON" step will tell you.
 
 ## Community catalog (experimental)
 
-`community.json` is a second, opt-in document: ~175 daily games converted from
+`community.json` is a second, opt-in document: ~270 daily games converted from
 [awesome-daily-minigames](https://github.com/guilyx/awesome-daily-minigames),
 which is CC0-1.0 (public domain, no attribution or share-alike conditions, so a
 paid app can use it). The app fetches it **only** when Settings → Experimental →
@@ -86,6 +86,8 @@ Rebuild it with `python3 catalog/build_community.py`; `catalog/known_hosts.txt`
 lists the domains Puzzlement already has, so its own games aren't duplicated.
 Games added by hand go in `community_extras.json`, which every rebuild appends.
 Delete an entry there once the game is in `catalog.json`.
+Games reviewed and left out go in `community_skip.json` with the reason, so the
+weekly refresh does not bring them back.
 The "Refresh community catalog" action does this weekly and opens a pull request
 so new upstream entries get a look before they ship.
 

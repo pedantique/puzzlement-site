@@ -174,6 +174,15 @@ def convert(games: list[dict], known_hosts: set[str]) -> list[dict]:
     return sorted(out, key=lambda x: x["name"].lower())
 
 
+def load_skips(path) -> dict:
+    """Upstream games reviewed and left out: id -> why. Without this the
+    weekly rebuild brings back everything that was taken out by hand."""
+    try:
+        return json.load(open(path))
+    except FileNotFoundError:
+        return {}
+
+
 def location(url: str) -> tuple:
     """Host and path segments, so games sharing one site can be told apart."""
     path = re.sub(r"^https?://[^/]+", "", url).split("?")[0].split("#")[0]
@@ -237,6 +246,8 @@ def main() -> int:
                          "offered again as community entries")
     ap.add_argument("--extras", default=str(pathlib.Path(__file__).with_name("community_extras.json")),
                     help="hand-written community entries the upstream list does not carry")
+    ap.add_argument("--skip", default=str(pathlib.Path(__file__).with_name("community_skip.json")),
+                    help="upstream ids to leave out, each with the reason")
     args = ap.parse_args()
 
     with urllib.request.urlopen(args.source, timeout=60) as r:
@@ -272,6 +283,11 @@ def main() -> int:
     # Checked against the CURATED overlay only, not known_hosts.txt: that
     # file carries coffeefirst.games precisely to keep the upstream list's
     # publisher-level row out, and these nine are the games behind it.
+    skips = load_skips(args.skip)
+    for game in games:
+        if game["id"] in skips:
+            print(f"skipped {game['name']}: {skips[game['id']]}", file=sys.stderr)
+    games = [g for g in games if g["id"] not in skips]
     # A hand-written entry replaces an upstream one with the same id.
     extras = load_extras(args.extras, overlay_urls)
     extra_ids = {g["id"] for g in extras}
