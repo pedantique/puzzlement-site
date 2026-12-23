@@ -363,5 +363,277 @@
         }
       ]
     }
+  },
+  {
+    "id": "community-one-hit-wonder",
+    "name": "One Hit Wonder",
+    "emoji": "🎯",
+    "url": "https://lex.games/onehitwonder/",
+    "source": "Community",
+    "description": "One guess is already on the board. Only one answer fits",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 108
+      }
+    }
+  },
+  {
+    "id": "community-go-seek",
+    "name": "Go Seek",
+    "emoji": "🔎",
+    "url": "https://lex.games/goseek/",
+    "source": "Community",
+    "description": "Find and trace the long word hidden in a grid",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 39
+      }
+    }
+  },
+  {
+    "id": "community-conlextions",
+    "name": "Conlextions",
+    "emoji": "🧩",
+    "url": "https://lex.games/connections/",
+    "source": "Community",
+    "description": "Sort sixteen terms into four groups of four",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 1201
+      }
+    }
+  },
+  {
+    "id": "community-lexicogs",
+    "name": "Lexicogs",
+    "emoji": "⚙️",
+    "url": "https://lex.games/lexicogs/",
+    "source": "Community",
+    "description": "Solve seven clues by joining word chunks",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 1023
+      }
+    }
+  },
+  {
+    "id": "community-by-a-vowel",
+    "name": "By A Vowel",
+    "emoji": "🅰️",
+    "url": "https://lex.games/byavowel/",
+    "source": "Community",
+    "description": "Five jumbled words, each missing a different vowel",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 1015
+      }
+    }
+  },
+  {
+    "id": "community-lex-mini-crossword",
+    "name": "Lex Mini Crossword",
+    "emoji": "◻️",
+    "url": "https://lex.games/mini/",
+    "source": "Community",
+    "description": "Indie mini crossword with a friendlier clue voice than the newspaper minis",
+    "category": "Crossword",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 1011
+      }
+    }
+  },
+  {
+    "id": "community-square-dance",
+    "name": "Square Dance",
+    "emoji": "💃",
+    "url": "https://lex.games/squaredance",
+    "source": "Community",
+    "description": "Three jumbled words, each missing one letter",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 1119
+      }
+    }
+  },
+  {
+    "id": "community-six-appeal",
+    "name": "Six Appeal",
+    "emoji": "6️⃣",
+    "url": "https://lex.games/six/",
+    "source": "Community",
+    "description": "Six-letter Wordle meets Mastermind",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 1001
+      }
+    }
+  },
+  {
+    "id": "community-write-and-rung",
+    "name": "Write & Rung",
+    "emoji": "🪜",
+    "url": "https://lex.games/rung/",
+    "source": "Community",
+    "description": "Find the words, then put them in order as a word ladder",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 301
+      }
+    }
+  },
+  {
+    "id": "community-lex-cryptograms",
+    "name": "Lex Cryptograms",
+    "emoji": "🔐",
+    "url": "https://lex.games/cryptograms/",
+    "source": "Community",
+    "description": "Decode a quote. Odd numbers are free, even numbers need a subscription",
+    "category": "Word",
+    "access": "Freemium",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 458
+      }
+    }
+  },
+  {
+    "id": "community-lex-crossword",
+    "name": "Lex Crossword",
+    "emoji": "✏️",
+    "url": "https://lex.games/crossword",
+    "source": "Community",
+    "description": "Full-size crossword. Free on Sundays, subscription on other days",
+    "category": "Crossword",
+    "access": "Freemium",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none"
+    }
+  },
+  {
+    "id": "community-mind-control",
+    "name": "Mind Control",
+    "emoji": "🧠",
+    "url": "https://lex.games/mindcontrol/",
+    "source": "Community",
+    "description": "Logic puzzle inspired by Mastermind",
+    "category": "Logic",
+    "access": "Paid sub required",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight ET",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-12-23",
+        "number": 990
+      }
+    }
+  },
+  {
+    "id": "community-wordaround",
+    "name": "Wordaround",
+    "emoji": "🔄",
+    "url": "https://wordaround.app/",
+    "source": "Community",
+    "description": "Two letters are locked in place. Make as many words as you can in 4 minutes",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight local",
+      "popularityScore": 1,
+      "scoreShare": "none"
+    }
+  },
+  {
+    "id": "community-wordburger",
+    "name": "WordBurger",
+    "emoji": "🍔",
+    "url": "https://wordburger.app/",
+    "source": "Community",
+    "description": "Make words that start and end with the given letters in 60 seconds",
+    "category": "Word",
+    "access": "Free",
+    "classification": {
+      "cadence": "daily",
+      "resetTime": "Midnight local",
+      "popularityScore": 1,
+      "scoreShare": "none",
+      "editionNumberRef": {
+        "date": "2026-08-08",
+        "number": 1
+      }
+    }
   }
 ]

@@ -84,6 +84,8 @@ when the switch goes off.
 
 Rebuild it with `python3 catalog/build_community.py`; `catalog/known_hosts.txt`
 lists the domains Puzzlement already has, so its own games aren't duplicated.
+Games added by hand go in `community_extras.json`, which every rebuild appends.
+Delete an entry there once the game is in `catalog.json`.
 The "Refresh community catalog" action does this weekly and opens a pull request
 so new upstream entries get a look before they ship.
 

@@ -174,7 +174,24 @@ def convert(games: list[dict], known_hosts: set[str]) -> list[dict]:
     return sorted(out, key=lambda x: x["name"].lower())
 
 
-def load_extras(path, curated_hosts):
+def location(url: str) -> tuple:
+    """Host and path segments, so games sharing one site can be told apart."""
+    path = re.sub(r"^https?://[^/]+", "", url).split("?")[0].split("#")[0]
+    return registrable(url), tuple(p for p in path.lower().split("/") if p)
+
+
+def same_game(a: str, b: str) -> bool:
+    """True when one URL is the other, or sits underneath it.
+
+    lex.games/goseek and lex.games/goseek/39 are one game; lex.games/goseek
+    and lex.games/six are not. A bare domain covers everything on it.
+    """
+    (host_a, path_a), (host_b, path_b) = location(a), location(b)
+    n = min(len(path_a), len(path_b))
+    return host_a == host_b and path_a[:n] == path_b[:n]
+
+
+def load_extras(path, curated_urls):
     """Games found by hand that the upstream list does not carry.
 
     CoffeeFirst's nine are the first of these. They were written up properly
@@ -189,10 +206,12 @@ def load_extras(path, curated_hosts):
     they live in their own file and are appended on every run.
 
     A game that later earns a curated entry should be DELETED from the
-    extras file rather than left in both: the host dedupe above reads the
-    overlay, so the curated copy would win and this one would quietly
-    disappear anyway — which is the same confusion One Up caused when it
-    appeared twice with two different reset times.
+    extras file rather than left in both: the curated copy wins and this one
+    quietly disappears anyway — which is the same confusion One Up caused
+    when it appeared twice with two different reset times.
+
+    Matched on the game's URL, not its host: Lex.Games has a dozen games on
+    one domain, and promoting one must not drop the rest.
     """
     try:
         extras = json.load(open(path))
@@ -200,9 +219,8 @@ def load_extras(path, curated_hosts):
         return []
     kept = []
     for game in extras:
-        host = registrable(game["url"])
-        if host in curated_hosts:
-            print(f"extras: {game['id']} skipped, {host} has a curated entry now", file=sys.stderr)
+        if any(same_game(game["url"], url) for url in curated_urls):
+            print(f"extras: {game['id']} skipped, it has a curated entry now", file=sys.stderr)
             continue
         kept.append(game)
     return kept
@@ -235,7 +253,7 @@ def main() -> int:
     # instead of its real midnight GMT, so the app offered the same game twice
     # and got the reset wrong on one of them. Read the overlay instead of
     # trusting the list to have been kept in step.
-    overlay_hosts = set()
+    overlay_hosts, overlay_urls = set(), []
     try:
         overlay = json.load(open(args.catalog))
         entries = list(overlay.get("added") or [])
@@ -245,6 +263,7 @@ def main() -> int:
             url = (entry.get("puzzle") or entry).get("url")
             if url:
                 overlay_hosts.add(registrable(url))
+                overlay_urls.append(url)
         known |= overlay_hosts
     except (FileNotFoundError, json.JSONDecodeError):
         pass
@@ -253,7 +272,10 @@ def main() -> int:
     # Checked against the CURATED overlay only, not known_hosts.txt: that
     # file carries coffeefirst.games precisely to keep the upstream list's
     # publisher-level row out, and these nine are the games behind it.
-    games += load_extras(args.extras, overlay_hosts)
+    # A hand-written entry replaces an upstream one with the same id.
+    extras = load_extras(args.extras, overlay_urls)
+    extra_ids = {g["id"] for g in extras}
+    games = [g for g in games if g["id"] not in extra_ids] + extras
     games.sort(key=lambda g: g["id"])
 
     # Keep the stamp from last time when nothing actually changed, so the weekly
