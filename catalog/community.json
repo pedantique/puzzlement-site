@@ -1,10 +1,42 @@
 {
   "schemaVersion": 1,
   "warning": "Unvetted. Some of these games will not load, fit, reset or score correctly in an embedded web view.",
-  "updated": "2026-12-23T21:51:47Z",
+  "updated": "2026-12-29",
   "source": "https://github.com/guilyx/awesome-daily-minigames (CC0-1.0)",
   "note": "Community list, not vetted by Puzzlement. Shown only when Settings > Experimental > Community puzzles is on.",
   "added": [
+    {
+      "id": "community-3pick2",
+      "name": "3Pick2",
+      "emoji": "❓",
+      "url": "https://3pick2.com/",
+      "source": "Community",
+      "description": "Keep two of three daily options, each hiding a catch, then compare your picks with friends",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-a-snip-of-light-daily",
+      "name": "A Snip of Light Daily",
+      "emoji": "🤔",
+      "url": "https://a88132100.github.io/RowReceipt/snip-light/daily/",
+      "source": "Community",
+      "description": "Follow a sequence of folds on a six-by-six paper sheet, cutting groups of diamonds so the right pairs line up for each later fold",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
     {
       "id": "community-absurdle",
       "name": "Absurdle",
@@ -360,6 +392,22 @@
       }
     },
     {
+      "id": "community-bento-ferry-daily-box",
+      "name": "Bento Ferry · Daily Box",
+      "emoji": "🤔",
+      "url": "https://chirpdeck.pages.dev/bento-ferry/",
+      "source": "Community",
+      "description": "Drop four fixed, unrotatable shapes into a 4×4 lunchbox to fill every square, with every drop counted toward a perfect four",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-bigger-vs",
       "name": "Bigger vs",
       "emoji": "🖼️",
@@ -408,6 +456,22 @@
       }
     },
     {
+      "id": "community-blitzillion",
+      "name": "Blitzillion",
+      "emoji": "⚽",
+      "url": "https://blitzillion.io/",
+      "source": "Community",
+      "description": "Name a valid NFL player, quarterback, or team for seven 25-second prompts, where rarer answers score up to 100 points",
+      "category": "Sports",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-bljdle",
       "name": "BLJdle",
       "emoji": "❓",
@@ -418,6 +482,38 @@
       "access": "Free",
       "classification": {
         "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-block-puzzle",
+      "name": "Block Puzzle",
+      "emoji": "🤔",
+      "url": "https://www.blockpuzzletorture.store/",
+      "source": "Community",
+      "description": "Daily block puzzle: fit fixed-orientation blocks into a shared 4×4 board, cutting oversized pieces with scissors",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-bookillion",
+      "name": "Bookillion",
+      "emoji": "❓",
+      "url": "https://bookillion.io/",
+      "source": "Community",
+      "description": "Name books, authors, characters, and fantasy or romance series across seven timed daily prompts, where rarer correct answers score more",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
@@ -447,6 +543,38 @@
       "source": "Community",
       "description": "One shared main game a day that rotates between a mixed-knowledge quiz, a word game and a number puzzle, plus an optional extra",
       "category": "Word",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-bridge-stress-test",
+      "name": "Bridge Stress Test",
+      "emoji": "🤔",
+      "url": "https://antgames.ai/play/bridge-stress-test/",
+      "source": "Community",
+      "description": "Build a railway bridge from timber, rope, iron and steel for a daily engineering challenge with real-time stress colours and slow-motion break replay",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-build-a-beast",
+      "name": "Build a Beast",
+      "emoji": "🔬",
+      "url": "https://buildabeast.io/",
+      "source": "Community",
+      "description": "Take one body part from each of six real animals, then see how much health your beast has left after it fights the monster of the day",
+      "category": "Science",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -540,6 +668,22 @@
       }
     },
     {
+      "id": "community-chainlet",
+      "name": "Chainlet",
+      "emoji": "❓",
+      "url": "https://chainlet.online",
+      "source": "Community",
+      "description": "Answer five daily category prompts in a chain, where each answer must start with the last letter of the previous one and rarer answers score higher",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-chartered",
       "name": "Chartered",
       "emoji": "🌍",
@@ -620,6 +764,22 @@
       }
     },
     {
+      "id": "community-chimp-test",
+      "name": "Chimp Test",
+      "emoji": "🤔",
+      "url": "https://gameseachday.com/chimp-test",
+      "source": "Community",
+      "description": "Memorise where numbered tiles sit on a grid, then tap them in order once the numbers vanish",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-chroma",
       "name": "Chroma",
       "emoji": "🖼️",
@@ -675,6 +835,22 @@
       "source": "Community",
       "description": "Vulture's 3x3 film grid — fill each cell with a movie matching both criteria",
       "category": "Movie & TV",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-clamber-game",
+      "name": "Clamber Game",
+      "emoji": "❓",
+      "url": "https://clambergame.com/",
+      "source": "Community",
+      "description": "Answer ten daily trivia prompts and climb higher for correct answers that fewer players gave",
+      "category": "Trivia",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -864,6 +1040,22 @@
       }
     },
     {
+      "id": "community-courtcut-daily",
+      "name": "CourtCut Daily",
+      "emoji": "⚽",
+      "url": "https://dlecentral.com/play/courtcut-daily",
+      "source": "Community",
+      "description": "Pick four basketball legends to keep and cut four from a daily themed eight-player room to hit the GM target",
+      "category": "Sports",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-couscous",
       "name": "Couscous",
       "emoji": "🔤",
@@ -978,12 +1170,44 @@
       }
     },
     {
+      "id": "community-crowdguess",
+      "name": "CrowdGuess",
+      "emoji": "❓",
+      "url": "https://minigamedaily.com/",
+      "source": "Community",
+      "description": "Guess the most common answer to five daily survey prompts, with one double-or-nothing bet per day and a two-player mind-meld round",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-daily-akari",
       "name": "Daily Akari",
       "emoji": "🤔",
       "url": "https://dailyakari.com/",
       "source": "Community",
       "description": "Light up every square of a grid without letting two bulbs see each other",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-daily-chess-puzzle",
+      "name": "Daily Chess Puzzle",
+      "emoji": "🤔",
+      "url": "https://dailychesspuzzle.app/",
+      "source": "Community",
+      "description": "Solve the day's chess tactic; if Stockfish approves a different line, the puzzle follows your variation",
       "category": "Logic",
       "access": "Free",
       "classification": {
@@ -1065,6 +1289,22 @@
       "source": "Community",
       "description": "A baseball trivia daily built around famous at-bats and box scores",
       "category": "Sports",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-daily-word-search",
+      "name": "Daily Word Search",
+      "emoji": "🔤",
+      "url": "https://coffeehourgames.com/daily-word-search/",
+      "source": "Community",
+      "description": "Find every word from the day's themed list in a grid that grows through the week, in six languages",
+      "category": "Word",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -1161,6 +1401,22 @@
       "source": "Community",
       "description": "Draft six hidden-era athletes one by one into five slots and a bench, then compare your simulated season against all 720 lineup permutations",
       "category": "Sports",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-dramillion",
+      "name": "Dramillion",
+      "emoji": "🎬",
+      "url": "https://dramillion.io/",
+      "source": "Community",
+      "description": "Name K-dramas, actors, OSTs and K-films for seven timed daily prompts, where rarer correct answers score more",
+      "category": "Movie & TV",
       "access": "Free",
       "classification": {
         "cadence": "unlimited",
@@ -1399,9 +1655,25 @@
       "emoji": "🤔",
       "url": "https://features.games/",
       "source": "Community",
-      "description": "Drag dots until no lines cross on eight shared daily untangling boards, with frozen, fused and linked dot twists",
+      "description": "Drag dots until no lines cross on six shared daily untangling boards, with frozen, fused and linked dot twists",
       "category": "Logic",
       "access": "Paid sub required",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-feli-s-trail",
+      "name": "Feli's Trail",
+      "emoji": "🖼️",
+      "url": "https://echoes-of-velora.kitchen-build.workers.dev/en/trail/",
+      "source": "Community",
+      "description": "Memorise a paw print's spot on a 1926 rooftop, then find the same spot in a picture of that roof two centuries later",
+      "category": "Visual",
+      "access": "Free",
       "classification": {
         "cadence": "daily",
         "resetTime": "Midnight local",
@@ -1672,6 +1944,22 @@
       }
     },
     {
+      "id": "community-golfbot",
+      "name": "GOLFBOT",
+      "emoji": "🤔",
+      "url": "https://golfbot.finnstergram.com/",
+      "source": "Community",
+      "description": "Putt three small holes a day where every gate moves one step each time you take a stroke",
+      "category": "Logic",
+      "access": "Paid sub required",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-google-feud",
       "name": "Google Feud",
       "emoji": "❓",
@@ -1711,6 +1999,22 @@
       "source": "Community",
       "description": "Identify the track from progressively longer snippets, Heardle-style",
       "category": "Music",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-guess-the-food",
+      "name": "Guess the Food",
+      "emoji": "❓",
+      "url": "https://guessthefoodgame.com/daily-challenge/",
+      "source": "Community",
+      "description": "Name five dishes from real food photos, spending points on origin, ingredient or name clues when you get stuck",
+      "category": "Trivia",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -1784,6 +2088,22 @@
       }
     },
     {
+      "id": "community-guessiloop",
+      "name": "GuessiLoop",
+      "emoji": "🔤",
+      "url": "https://guessiloop.com/",
+      "source": "Community",
+      "description": "Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-guessnow",
       "name": "guessNow",
       "emoji": "❓",
@@ -1792,6 +2112,38 @@
       "description": "Guess the year of five real archival photographs, with the provenance shown at each reveal",
       "category": "Trivia",
       "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-gumivoo",
+      "name": "Gumivoo",
+      "emoji": "🤔",
+      "url": "https://dlecentral.com/play/gumivoo",
+      "source": "Community",
+      "description": "Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-gummy-snap",
+      "name": "Gummy Snap",
+      "emoji": "🤔",
+      "url": "https://blockpuzzletorture.space/gummy-snap",
+      "source": "Community",
+      "description": "Fill the shared daily box by splitting and rejoining gummy pieces so they fit without gaps",
+      "category": "Logic",
+      "access": "Paid sub required",
       "classification": {
         "cadence": "daily",
         "resetTime": "Midnight local",
@@ -1871,6 +2223,22 @@
       "source": "Community",
       "description": "Guess the hex code of a displayed colour, digit by digit",
       "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-hold-the-line-daily",
+      "name": "Hold the Line Daily",
+      "emoji": "🤔",
+      "url": "https://puredalek.github.io/a-guilds-tale-press-kit/hold-the-line.html?challenge=daily",
+      "source": "Community",
+      "description": "Clear three enemy lanes in two rounds by choosing when each recruit should slash or guard against attacks shown in advance",
+      "category": "Logic",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -2008,6 +2376,22 @@
       }
     },
     {
+      "id": "community-japanese-tea-label-quiz",
+      "name": "Japanese Tea Label Quiz",
+      "emoji": "❓",
+      "url": "https://www.prefecturestea.com/japanese-tea-label-quiz",
+      "source": "Community",
+      "description": "Decode five real Japanese tea tin labels each day, reading kanji for prefectures, cultivars, harvest flushes, and Reiwa dates",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-jeopardy-j6",
       "name": "Jeopardy! J6",
       "emoji": "❓",
@@ -2088,6 +2472,22 @@
       }
     },
     {
+      "id": "community-kamea-daily-master",
+      "name": "Kamea Daily Master",
+      "emoji": "🤔",
+      "url": "https://retroarcade.ai/kamea/puzzles",
+      "source": "Community",
+      "description": "Force a win in three turns by jumping or sliding pieces whose moves change with the colour of the tile they land on",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-kegillion",
       "name": "Kegillion",
       "emoji": "❓",
@@ -2098,6 +2498,54 @@
       "access": "Free",
       "classification": {
         "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-keillion-game",
+      "name": "Keillion Game",
+      "emoji": "❓",
+      "url": "https://keilliongame.com/",
+      "source": "Community",
+      "description": "Answer seven timed open-ended prompts across a 210-category vault where rarer valid answers dive deeper toward 7,000 meters",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-key-signature-game",
+      "name": "Key Signature Game",
+      "emoji": "🎵",
+      "url": "https://copysprig.com/key-signature-game/",
+      "source": "Community",
+      "description": "Read eight notes on a treble staff and use each key signature to decide whether the circled note is flat, natural or sharp",
+      "category": "Music",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-kibuma",
+      "name": "Kibuma",
+      "emoji": "🖼️",
+      "url": "https://kibuma.site/",
+      "source": "Community",
+      "description": "Tune five daily prompts for colour, shape, speed, rhythm and sound by feel, scoring up to 500",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
@@ -2130,6 +2578,22 @@
       "access": "Free",
       "classification": {
         "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-kpopillion",
+      "name": "Kpopillion",
+      "emoji": "🎵",
+      "url": "https://kpopillion.io/",
+      "source": "Community",
+      "description": "Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more",
+      "category": "Music",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
@@ -2184,6 +2648,22 @@
       }
     },
     {
+      "id": "community-krillion-ufc",
+      "name": "Krillion UFC",
+      "emoji": "⚽",
+      "url": "https://krillionufc.org/",
+      "source": "Community",
+      "description": "Name an MMA fighter for each of seven daily clues within 30 seconds and score more for rarer correct answers",
+      "category": "Sports",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-le-mot",
       "name": "Le Mot",
       "emoji": "🔤",
@@ -2207,6 +2687,22 @@
       "source": "Community",
       "description": "Identify a film from its Letterboxd reviews, poster and stats",
       "category": "Movie & TV",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-letters-into-quotes",
+      "name": "Letters into Quotes",
+      "emoji": "🔤",
+      "url": "https://quotewise.io/games/letters/",
+      "source": "Community",
+      "description": "Guess letters to reveal a hidden quote with its author as the hint, where vowels cost two guesses and consonants one",
+      "category": "Word",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -2299,6 +2795,22 @@
       "source": "Community",
       "description": "The same idea, fully free and fully open source",
       "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-linklit",
+      "name": "Linklit",
+      "emoji": "🔤",
+      "url": "https://linklit.site/",
+      "source": "Community",
+      "description": "Fill in the five missing words between two given ends so every neighbouring pair forms a compound word or common phrase",
+      "category": "Word",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -2420,6 +2932,38 @@
       }
     },
     {
+      "id": "community-make-room",
+      "name": "Make Room",
+      "emoji": "🤔",
+      "url": "https://rigged.today/make-room",
+      "source": "Community",
+      "description": "Return one blocking item from a ballroom floor plan so enough connected squares open up to fit every guest, across three daily rooms",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-mapdle",
+      "name": "Mapdle",
+      "emoji": "🌍",
+      "url": "https://mapdle.app/",
+      "source": "Community",
+      "description": "Pin five historical milestones on an unlabeled world map, scored by country and distance",
+      "category": "Geography",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-mapster",
       "name": "Mapster",
       "emoji": "🌍",
@@ -2468,6 +3012,22 @@
       }
     },
     {
+      "id": "community-melodillion",
+      "name": "Melodillion",
+      "emoji": "🎵",
+      "url": "https://melodillion.io/",
+      "source": "Community",
+      "description": "Name an answer to seven music prompts in 25 seconds each; any correct answer counts, but rarer picks score more",
+      "category": "Music",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-meloguessr",
       "name": "MeloGuessr",
       "emoji": "🎵",
@@ -2476,6 +3036,22 @@
       "description": "GeoGuessr's format applied to sheet music and melodies",
       "category": "Music",
       "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-mergesaw",
+      "name": "Mergesaw",
+      "emoji": "🤔",
+      "url": "https://mergesaw.com/",
+      "source": "Community",
+      "description": "Swap tiles to rebuild the daily picture against the clock, moving correctly joined pieces as a single group",
+      "category": "Logic",
+      "access": "Paid sub required",
       "classification": {
         "cadence": "daily",
         "resetTime": "Midnight local",
@@ -2494,6 +3070,22 @@
       "access": "Free",
       "classification": {
         "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-milepost",
+      "name": "Milepost",
+      "emoji": "❓",
+      "url": "https://dharmeshtal85-blip.github.io/milepost-game/",
+      "source": "Community",
+      "description": "Seven 25-second daily prompts where rarer valid answers drive you farther across America",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
@@ -2575,6 +3167,22 @@
       "source": "Community",
       "description": "Deduce a mystery baseball player from team, position, age and stat feedback",
       "category": "Sports",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-morse-relay",
+      "name": "Morse Relay",
+      "emoji": "🎵",
+      "url": "https://www.blackravenai.com/apps/circuit-quest/morse/relay/",
+      "source": "Community",
+      "description": "Decode three two-letter Morse signals by ear or by sight; in the final round only the position of the pause changes",
+      "category": "Music",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -2796,6 +3404,22 @@
       }
     },
     {
+      "id": "community-oddlink",
+      "name": "ODDLINK",
+      "emoji": "🔤",
+      "url": "https://www.oddlink.me/",
+      "source": "Community",
+      "description": "See two pictures and type one word that links them in 30 seconds; the rarer your link, the more points it scores",
+      "category": "Word",
+      "access": "Paid sub required",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-oh-my-stars",
       "name": "Oh My Stars",
       "emoji": "❓",
@@ -2855,6 +3479,70 @@
       "source": "Community",
       "description": "Your shadow repeats your previous move one turn late; bring yourself to the sun and it to the moon on the same turn",
       "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-oneglyph",
+      "name": "Oneglyph",
+      "emoji": "🔤",
+      "url": "https://bigkel.tech/oneglyph/play/",
+      "source": "Community",
+      "description": "Swap one letter in each of three words (four in the final tier) with the same shared new letter to form valid new words",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-otterhop-the-daily-skip",
+      "name": "Otterhop — The Daily Skip",
+      "emoji": "❓",
+      "url": "https://otterhopgame.com/",
+      "source": "Community",
+      "description": "Type the longest valid answer in 7 timed daily rounds to skip your stone across the river, with forgiving fuzzy spelling and 5 topic packs",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-pagedle",
+      "name": "Pagedle",
+      "emoji": "❓",
+      "url": "https://pagedle.app",
+      "source": "Community",
+      "description": "Read a passage from a classic book and flip through an animated open book to guess the title or pinpoint the exact page",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-paint-swirl-game",
+      "name": "Paint Swirl Game",
+      "emoji": "🖼️",
+      "url": "https://paintswirlgames.com/",
+      "source": "Community",
+      "description": "Pour five paints, swirl them together and match three new target colours every day",
+      "category": "Visual",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -2944,12 +3632,60 @@
       }
     },
     {
+      "id": "community-plain-game",
+      "name": "Plain Game",
+      "emoji": "🖼️",
+      "url": "https://plaingame.fun/",
+      "source": "Community",
+      "description": "Seven daily rounds of naming things close to a target number or estimating everyday facts; an independent edition of Plain",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-play-color-by-number",
+      "name": "Play Color by Number",
+      "emoji": "🖼️",
+      "url": "https://playcolorbynumber.com/",
+      "source": "Community",
+      "description": "Fill in a shared daily color-by-number plate, drawn in either pixel or smooth vector style",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-play-color-guesser",
       "name": "Play Color Guesser",
       "emoji": "🖼️",
       "url": "https://playcolorguesser.com/",
       "source": "Community",
       "description": "A logo, flag, Pokémon or football crest appears in grey; pick its exact colour from memory within 20 seconds",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-play-headcount",
+      "name": "Play Headcount",
+      "emoji": "🖼️",
+      "url": "https://playheadcount.com/",
+      "source": "Community",
+      "description": "Inspect five quirky animated rooms each day and estimate the exact crowd count, with an unlimited practice mode",
       "category": "Visual",
       "access": "Free",
       "classification": {
@@ -2970,6 +3706,22 @@
       "access": "Free",
       "classification": {
         "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-playmixy",
+      "name": "Playmixy",
+      "emoji": "🔤",
+      "url": "https://playmixy.com/",
+      "source": "Community",
+      "description": "Answer daily trivia prompts with rare or popular answers, or pin a country that fits the day's map clue",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
@@ -3072,6 +3824,22 @@
       }
     },
     {
+      "id": "community-price-check-by-dailyplay",
+      "name": "Price Check by DailyPlay",
+      "emoji": "🖼️",
+      "url": "https://dailyplay.org/costcodle/",
+      "source": "Community",
+      "description": "Guess the historical price of a grocery item in six tries with higher-or-lower clues",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-primel",
       "name": "Primel",
       "emoji": "🔢",
@@ -3152,6 +3920,22 @@
       }
     },
     {
+      "id": "community-puzzleblip",
+      "name": "PuzzleBlip",
+      "emoji": "❓",
+      "url": "https://puzzleblip.com/krillion/daily-challenge",
+      "source": "Community",
+      "description": "A daily 7-prompt rare-answer trivia game where obscure valid answers drill deeper toward Earth's core, with unlimited themed and reverse modes",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-quorbit",
       "name": "Quorbit",
       "emoji": "❓",
@@ -3168,6 +3952,22 @@
       }
     },
     {
+      "id": "community-randommovie-daily",
+      "name": "RandomMovie Daily",
+      "emoji": "🎬",
+      "url": "https://randommovie.app/daily",
+      "source": "Community",
+      "description": "Guess the daily movie from progressive clues and release details",
+      "category": "Movie & TV",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-rankle",
       "name": "Rankle",
       "emoji": "❓",
@@ -3175,6 +3975,38 @@
       "source": "Community",
       "description": "Put five things in the correct order — by size, date, price or whatever the day demands",
       "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-rarebot",
+      "name": "RAREBOT",
+      "emoji": "❓",
+      "url": "https://rarebot.finnstergram.com/",
+      "source": "Community",
+      "description": "Answer seven prompts with twenty-five seconds each; the rarer your correct answer, the more it scores",
+      "category": "Trivia",
+      "access": "Paid sub required",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-rareword",
+      "name": "Rareword",
+      "emoji": "🔤",
+      "url": "https://wordscorner.com/rareword",
+      "source": "Community",
+      "description": "Seven daily prompts like \"a word with Q but no U\", where rarer real words score more points",
+      "category": "Word",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -3322,6 +4154,38 @@
       "access": "Free",
       "classification": {
         "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-rivallion",
+      "name": "Rivallion",
+      "emoji": "❓",
+      "url": "https://www.rivallion.com/",
+      "source": "Community",
+      "description": "Name Marvel Rivals heroes, costumes, abilities or maps across seven timed prompts, where rarer correct answers score more",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-roam",
+      "name": "Roam",
+      "emoji": "🖼️",
+      "url": "https://www.roamknight.com/",
+      "source": "Community",
+      "description": "Estimate seven real-world numbers a day with one timed guess each, scored by how close you land",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
@@ -3538,6 +4402,22 @@
       }
     },
     {
+      "id": "community-silly-bakery",
+      "name": "Silly Bakery",
+      "emoji": "🔤",
+      "url": "https://sillybakery.com/",
+      "source": "Community",
+      "description": "Five daily mini-games, from naming songs off short clips to estimating sizes and dropping map pins, each awarding a collectible card",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-six-appeal",
       "name": "Six Appeal",
       "emoji": "6️⃣",
@@ -3558,6 +4438,38 @@
       }
     },
     {
+      "id": "community-slicepar",
+      "name": "Slicepar",
+      "emoji": "🖼️",
+      "url": "https://gameseachday.com/slicepar",
+      "source": "Community",
+      "description": "Cut everyday shapes with straight lines to split them as evenly as you can, with the percentages hidden until you let go",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-smartest-country-games",
+      "name": "Smartest Country Games",
+      "emoji": "❓",
+      "url": "https://smartestcountrygames.com/daily-challenge",
+      "source": "Community",
+      "description": "Play a daily 1v1 world trivia challenge across 196 countries covering geography, flags, science, and history",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-smashdle",
       "name": "Smashdle",
       "emoji": "❓",
@@ -3565,6 +4477,22 @@
       "source": "Community",
       "description": "Super Smash Bros. character, move and stage guessing modes",
       "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-songslice",
+      "name": "SongSlice",
+      "emoji": "🎵",
+      "url": "https://sillybakery.com/songslice/",
+      "source": "Community",
+      "description": "Name five hit songs from clips that start at a tenth of a second, choosing when to hear more; shorter catches earn rarer vinyl cards",
+      "category": "Music",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -3614,6 +4542,22 @@
       "description": "Seven trivia prompts at 25 seconds each, where rarer correct answers launch your pixel rocket farther into space",
       "category": "Trivia",
       "access": "Paid sub required",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-spoilers-ahead",
+      "name": "Spoilers Ahead",
+      "emoji": "🎬",
+      "url": "https://dlecentral.com/play/spoilers-ahead",
+      "source": "Community",
+      "description": "Reveal hidden words from a famous movie plot step by step and identify the film within six guesses",
+      "category": "Movie & TV",
+      "access": "Free",
       "classification": {
         "cadence": "daily",
         "resetTime": "Midnight local",
@@ -3722,6 +4666,22 @@
       }
     },
     {
+      "id": "community-squingo",
+      "name": "Squingo",
+      "emoji": "❓",
+      "url": "https://playdlegames.com/play/squingo",
+      "source": "Community",
+      "description": "Answer nine category prompts on a 3x3 board to complete daily word and trivia Bingo lines",
+      "category": "Trivia",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-squirdle",
       "name": "Squirdle",
       "emoji": "❓",
@@ -3744,6 +4704,22 @@
       "url": "https://squishybilliards.com/",
       "source": "Community",
       "description": "A daily trick-shot puzzle played with deformable billiard balls",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-star-against-the-dark",
+      "name": "Star Against the Dark",
+      "emoji": "🤔",
+      "url": "https://antgames.ai/play/star-against-the-dark/",
+      "source": "Community",
+      "description": "A daily space survivor-like run where orbiting worlds whip around as weapons and line up to fire alignment beams across five epochs",
       "category": "Logic",
       "access": "Free",
       "classification": {
@@ -3933,6 +4909,22 @@
       }
     },
     {
+      "id": "community-sundial-strait",
+      "name": "Sundial Strait",
+      "emoji": "🤔",
+      "url": "https://lz020316.github.io/sundial-strait/#daily",
+      "source": "Community",
+      "description": "Sail a ferry along every route exactly once, crossing by day or night as each route's gate demands, and finish at the lighthouse",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-survivle",
       "name": "Survivle",
       "emoji": "🔤",
@@ -4045,6 +5037,22 @@
       }
     },
     {
+      "id": "community-tile-zen",
+      "name": "Tile Zen",
+      "emoji": "🤔",
+      "url": "https://tiles.deepfundai.com/",
+      "source": "Community",
+      "description": "Clear layered tiles into a seven-slot tray in matching triples, with a new solvable pagoda layout each UTC day",
+      "category": "Logic",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-timdle",
       "name": "Timdle",
       "emoji": "❓",
@@ -4093,6 +5101,54 @@
       }
     },
     {
+      "id": "community-tipoff",
+      "name": "Tipoff",
+      "emoji": "⚽",
+      "url": "https://playtipoff.com/",
+      "source": "Community",
+      "description": "Three real sports photos a day; guess who is pictured, pin where it was taken on a map and pick the year",
+      "category": "Sports",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-tonbot",
+      "name": "TONBOT",
+      "emoji": "❓",
+      "url": "https://tonbot.finnstergram.com/",
+      "source": "Community",
+      "description": "Name answers in the category of the day whose hidden numbers add up to exactly 100 in three throws; go over and you are bust",
+      "category": "Trivia",
+      "access": "Paid sub required",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-toon-tone",
+      "name": "Toon Tone",
+      "emoji": "🖼️",
+      "url": "https://toontone.io/",
+      "source": "Community",
+      "description": "Guess the exact colour of a daily cartoon, anime or superhero character from memory, dialling it in with HSB sliders",
+      "category": "Visual",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-travle",
       "name": "Travle",
       "emoji": "🌍",
@@ -4100,6 +5156,22 @@
       "source": "Community",
       "description": "Connect a start country to an end country by naming the chain of neighbours between them",
       "category": "Geography",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-trionine",
+      "name": "TrioNine",
+      "emoji": "🔤",
+      "url": "https://trionine.day/",
+      "source": "Community",
+      "description": "Sort nine words into three connected groups of three, with four mistakes allowed on each daily board",
+      "category": "Word",
       "access": "Free",
       "classification": {
         "cadence": "daily",
@@ -4157,6 +5229,22 @@
       }
     },
     {
+      "id": "community-vennett-daily-cryptic",
+      "name": "Vennett Daily Cryptic",
+      "emoji": "◻️",
+      "url": "https://vennett.app/en/criptico",
+      "source": "Community",
+      "description": "One cryptic clue a day on money and markets, with separate hints for the definition, indicator, fodder and letters",
+      "category": "Crossword",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
       "id": "community-vowelkit",
       "name": "Vowelkit",
       "emoji": "🔤",
@@ -4167,6 +5255,22 @@
       "access": "Free",
       "classification": {
         "cadence": "unlimited",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-warmer-warmer",
+      "name": "Warmer Warmer",
+      "emoji": "🔤",
+      "url": "https://warmerwarmer.com/",
+      "source": "Community",
+      "description": "Guess any word and a temperature shows how close its meaning is to the secret word, in more than 30 languages",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "cadence": "daily",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
@@ -4443,6 +5547,22 @@
       "access": "Free",
       "classification": {
         "cadence": "daily",
+        "resetTime": "Midnight local",
+        "popularityScore": 1,
+        "scoreShare": "none"
+      }
+    },
+    {
+      "id": "community-wordjump",
+      "name": "WordJump",
+      "emoji": "🔤",
+      "url": "https://wordjump.fun/",
+      "source": "Community",
+      "description": "A free daily word ladder: change one letter at a time to climb from a start word to a target word",
+      "category": "Word",
+      "access": "Free",
+      "classification": {
+        "cadence": "unlimited",
         "resetTime": "Midnight local",
         "popularityScore": 1,
         "scoreShare": "none"
