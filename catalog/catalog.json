@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22T21:08:02Z",
+  "updated": "2026-12-29T21:14:04Z",
   "siteFixRules": [
     {
       "trigger": {
@@ -152,15 +152,16 @@
           "2026-12-02": "https://www.nytimes.com/games/bonus/connections/3x3/2026-12-02-1356",
           "2026-12-09": "https://www.nytimes.com/games/bonus/connections/3x3/2026-12-09-1357",
           "2026-12-16": "https://www.nytimes.com/games/bonus/connections/3x3/2026-12-16-1387",
-          "2026-12-23": "https://www.nytimes.com/games/bonus/connections/3x3/2026-12-23-1395"
+          "2026-12-23": "https://www.nytimes.com/games/bonus/connections/3x3/2026-12-23-1395",
+          "2026-12-30": "https://www.nytimes.com/games/bonus/connections/3x3/2026-12-30-1396"
         }
       }
     },
     "wordle-in-1": {
       "classification": {
         "editionNumberRef": {
-          "date": "2026-12-23",
-          "number": 19
+          "date": "2026-12-30",
+          "number": 20
         },
         "shareButtonLabel": "Share your results",
         "primaryMetric": "time",
@@ -191,7 +192,8 @@
           "2026-12-02": "https://www.nytimes.com/games/bonus/wordle-in-one/standard/2026-12-02-17",
           "2026-12-09": "https://www.nytimes.com/games/bonus/wordle-in-one/standard/2026-12-09-16",
           "2026-12-16": "https://www.nytimes.com/games/bonus/wordle-in-one/standard/2026-12-16-18",
-          "2026-12-23": "https://www.nytimes.com/games/bonus/wordle-in-one/standard/2026-12-23-19"
+          "2026-12-23": "https://www.nytimes.com/games/bonus/wordle-in-one/standard/2026-12-23-19",
+          "2026-12-30": "https://www.nytimes.com/games/bonus/wordle-in-one/standard/2026-12-30-20"
         }
       }
     },
@@ -225,7 +227,8 @@
           "2026-12-02": "https://www.nytimes.com/games/bonus/crossword/mini/2026-12-01",
           "2026-12-09": "https://www.nytimes.com/games/bonus/crossword/mini/2026-12-09",
           "2026-12-16": "https://www.nytimes.com/games/bonus/crossword/mini/2026-12-15",
-          "2026-12-23": "https://www.nytimes.com/games/bonus/crossword/mini/2026-12-22"
+          "2026-12-23": "https://www.nytimes.com/games/bonus/crossword/mini/2026-12-22",
+          "2026-12-30": "https://www.nytimes.com/games/bonus/crossword/mini/2026-12-29"
         }
       }
     },
@@ -531,7 +534,8 @@
         "manualArchiveURLs": {
           "2026-11-18": "https://www.nytimes.com/games/bonus/strands/proper/2026-11-18-1200",
           "2026-12-02": "https://www.nytimes.com/games/bonus/strands/proper/2026-12-02-1209",
-          "2026-12-16": "https://www.nytimes.com/games/bonus/strands/proper/2026-12-16-1229"
+          "2026-12-16": "https://www.nytimes.com/games/bonus/strands/proper/2026-12-16-1229",
+          "2026-12-30": "https://www.nytimes.com/games/bonus/strands/proper/2026-12-30-1245"
         },
         "dateURLReset": {
           "hour": 0,
@@ -569,7 +573,8 @@
         "resetTime": "Midnight ET",
         "manualArchiveURLs": {
           "2026-12-16": "https://www.nytimes.com/games/bonus/sudoku/sixy/2026-12-16-3",
-          "2026-12-23": "https://www.nytimes.com/games/bonus/sudoku/sixy/2026-12-23-4"
+          "2026-12-23": "https://www.nytimes.com/games/bonus/sudoku/sixy/2026-12-23-4",
+          "2026-12-30": "https://www.nytimes.com/games/bonus/sudoku/sixy/2026-12-30-6"
         },
         "dateURLReset": {
           "hour": 0,
